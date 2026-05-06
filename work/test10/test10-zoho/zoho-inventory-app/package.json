@@ -1,0 +1,15 @@
+{
+  "name": "zoho-inventory-app",
+  "version": "1.0.0",
+  "description": "A Node.js application to fetch and display contacts from Zoho Inventory API.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "axios": "^0.21.1"
+  },
+  "author": "",
+  "license": "ISC"
+}

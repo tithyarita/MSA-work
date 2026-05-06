@@ -1,0 +1,34 @@
+[
+  {
+    "guid": {
+      "a": "f937327d-dea4-44f1-79db-ff594d4c298a",
+      "b": ""
+    },
+    "extraType": "ResItemGraphMaterial",
+    "name": "Glitter_HIGHLIGHTER_material",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.4.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7501073487034040336",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7501073487034040336\\Materials\\Glitter_HIGHLIGHTER_material.mg",
+    "skinObjGuid": "Guid(5582562066964726096, 11627918044743323520)",
+    "references": [
+      {
+        "propertyName": "_Texturev_v2D90f7d489",
+        "guid": "4be9b263-5147-957d-8104-32145bf83aa3"
+      },
+      {
+        "propertyName": "_Custom_Sampler2D_7",
+        "guid": "ee949995-ce69-72b2-c6ea-83db827d26d6"
+      },
+      {
+        "propertyName": "_Custom_Sampler2D_5",
+        "guid": "33aba22c-a1d4-deb2-02cf-7bb47edb3f6d"
+      }
+    ],
+    "currAuslVersion": "1.0.0"
+  }
+]

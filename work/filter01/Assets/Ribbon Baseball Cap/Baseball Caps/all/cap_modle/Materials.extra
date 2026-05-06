@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "72378d6d-1c40-52b5-1daf-dff9cddb18cb",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Materials",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

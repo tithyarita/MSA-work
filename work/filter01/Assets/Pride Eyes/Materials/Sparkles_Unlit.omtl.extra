@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "822a6219-7675-0d27-3064-792e738bf267",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "Sparkles_Unlit",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.6.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7501073487034040336",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7501073487034040336\\Materials\\Sparkles_Unlit.omtl",
+    "skinObjGuid": "Guid(5082028732882176763, 1297132040134386599)",
+    "references": [
+      {
+        "propertyName": "_AlbedoTexture",
+        "guid": "cadedcab-ab6e-9d55-2631-77772627a762"
+      },
+      {
+        "propertyName": "_OpacityTexture",
+        "guid": "00000000-0000-0000-0000-000000000021"
+      }
+    ],
+    "currAuslVersion": "1.0.0"
+  }
+]

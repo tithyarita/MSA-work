@@ -1,0 +1,28 @@
+[
+  {
+    "guid": {
+      "a": "ae802259-47fb-3392-ad7a-34d73d946420",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "texture",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7559314045833265169.ame\\image\\texture.png"
+  }
+]

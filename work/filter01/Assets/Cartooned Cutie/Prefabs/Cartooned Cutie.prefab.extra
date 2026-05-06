@@ -1,0 +1,248 @@
+[
+  {
+    "guid": {
+      "a": "48d5aac0-b735-2f7c-9183-8463ecfba9a1",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "Cartooned Cutie",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "1.0.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "relatedResourceGuids": [
+      "68342d3f-3c17-c04b-ea84-a0aae7f0eaaf",
+      "259eb553-04ea-ccda-3aa0-128bc30062f7",
+      "bfa9ba1a-4da3-da75-8e67-c3690ff4934b",
+      "e60d042c-4b24-2890-52ac-9a3b3277f479",
+      "ed25eac5-4202-841a-cd02-d1683fc22a0d",
+      "3c203bb1-26c4-52a1-9294-c553e8d038c8",
+      "2af47339-7cea-4e79-2d6c-dbe6d81a32da",
+      "f83b9ed1-feb8-b99e-4944-1cf97efad0c7",
+      "cb764e3a-7074-b080-7bac-4d55ee468297",
+      "da9187b6-9c3c-53c4-6f97-82adfb359ad4",
+      "573ddcfc-fa79-d409-6b1a-35035532c847",
+      "80ad8159-aaa0-8040-fced-f8248d1cfbaa",
+      "580718f1-e801-078a-a731-c1f7652ea705",
+      "6a1997e5-8fe6-ccb7-c327-5d70f2801a6a",
+      "57d96304-6caa-3ac5-b7b3-e8d708d6c0a3",
+      "7e6159a0-6de1-6a6f-b46c-238899469b84"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "6d86e40f-130c-c922-0f9c-0a64413e6297",
+          "b": ""
+        },
+        "objGuid": "Guid(5339970059302678195, 9358330723496812972)",
+        "extraType": "Entity",
+        "name": "Cartooned Cutie",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "54f05146-5300-7324-d40a-1fe747e5a16c",
+          "b": ""
+        },
+        "objGuid": "Guid(5527112224801449809, 17985194383951038336)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "0ecc35ae-53ae-3b10-d559-51adf1a7af6c",
+          "b": ""
+        },
+        "objGuid": "Guid(5294168344468257422, 15265483639320625060)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "f9882f69-86ac-3e71-e095-d1a57bfadc37",
+          "b": ""
+        },
+        "objGuid": "Guid(5439960392161098038, 14597585813473002934)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "c25b33ad-c238-cdac-b730-b24fc3cf3e14",
+          "b": ""
+        },
+        "objGuid": "Guid(5130414576833130021, 14058740482808645291)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "45a901f8-4706-41ad-a593-ff9c1d0c7b84",
+          "b": ""
+        },
+        "objGuid": "Guid(5367031086988799256, 5764657524198432134)",
+        "extraType": "Entity",
+        "name": "GAN Camera",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_gan",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "3935b4e9-5440-d93b-f405-c65bcd07b48d",
+          "b": ""
+        },
+        "objGuid": "Guid(5485596201961569114, 16587822126223256738)",
+        "extraType": "Camera",
+        "name": "Camera",
+        "rttiType": "Camera",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "enableMask": false,
+        "maskTexture": "00000000-0000-0000-0000-000000000802",
+        "isAnimatorBound": false
+      },
+      {
+        "guid": {
+          "a": "98a8edd8-036f-b2dc-c4f3-dc3883ad2577",
+          "b": ""
+        },
+        "objGuid": "Guid(4903271728412191011, 872659507543543223)",
+        "extraType": "Entity",
+        "name": "Cartooned Cutie",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_gan",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "aedb0a41-af53-ce0a-20a8-689dae0b699b",
+          "b": ""
+        },
+        "objGuid": "Guid(5196023323739469171, 15845956895686638728)",
+        "extraType": "GanComponent",
+        "name": "Generative Effects",
+        "rttiType": "JSScriptComponent",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "ganAsset": "f83b9ed1-feb8-b99e-4944-1cf97efad0c7"
+      },
+      {
+        "guid": {
+          "a": "722e95c3-0dab-f849-0451-9c4f65957620",
+          "b": ""
+        },
+        "objGuid": "Guid(5730713361856705226, 2214364732297118637)",
+        "extraType": "Entity",
+        "name": "Cartooned Cutie Distortion",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_face_shape",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "729cf70d-be36-ff1f-14aa-b7afc157b482",
+          "b": ""
+        },
+        "objGuid": "Guid(4748204153285844168, 10052795038468242326)",
+        "extraType": "GanComponent",
+        "name": "Generative Effects",
+        "rttiType": "JSScriptComponent",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "ganAsset": "7e6159a0-6de1-6a6f-b46c-238899469b84"
+      }
+    ],
+    "effectNodeType": 1,
+    "dependencyData": []
+  }
+]

@@ -1,0 +1,1547 @@
+%YAML 1.1
+--- !Scene &1
+name: !<str> ""
+guid: {a: 7875085725817850609, b: 329766013828765107}
+editSceneGuid: {a: 0, b: 0}
+calibrateVer: !<str> V5
+entities:
+  - __class: Entity
+    name: !<str> Camera
+    guid: {a: 10180214583793075010, b: 13085474825770890632}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 2}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 18393534764065644695, b: 16547619468206596491}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: RENDERQUEUE_AND_DEPTH
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> GAN
+    guid: {a: 5200660896914581394, b: 15748325419792135615}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 25}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 4753354254690622944, b: 10575337670720881060}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 401
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: GAN
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> Filter
+    guid: {a: 5354931294629934444, b: 1595431825865207168}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 31}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 4782257469153510068, b: 9445055425590357168}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 2001
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: Filter
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> Face Mask
+    guid: {a: 5427178506099381781, b: 115934770370537645}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 33}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 5601558545157951597, b: 13797170940365575863}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 2501
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: FaceMakeup
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> General
+    guid: {a: 8235238043598186243, b: 16840308208679013795}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 14792803682663561050, b: 6161520050080348315}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 8001
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: Other
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> Directional Light
+    guid: {a: 815069582473778930, b: 3860102513852982437}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 4}
+      - __class: DirectionalLight
+        name: !<str> ""
+        guid: {a: 8739102965005804130, b: 6461487404246441657}
+        enabled: true
+        color: {x: 1, y: 1, z: 1}
+        intensiy: 1
+        shadowEnable: false
+        shadowEnableNew: false
+        shadowResolution: {x: 256, y: 256}
+        shadowBias: 0
+        shadowStrength: 1
+        useSoftShadow: false
+        shadowSoftness: 1
+        blurRadius: 1.299999952316284
+        blurNum: 0
+        selfShadowGradient: 0
+        shadowColor: {x: 0, y: 0, z: 0}
+        InitStrength: 0.300000011920929
+        EsmC: 0.03500000014901161
+        lightingLayers: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderMode:
+          __class: LightRenderMode
+          value: AUTO
+        shadowArea: 100
+        autoShadowFrustum: true
+        autoShadowFrustumSize: true
+        shadowFrustumZNear: 1
+        shadowFrustumZFar: 100
+        useFastShadow: true
+        cookieSize: 1
+        softShadowType:
+          __class: SoftShadowType
+          value: PCF
+        EVSMExponents: {x: 4, y: 4}
+        contactShadowEnable: false
+        lightUnit:
+          __class: LightUnit
+          value: Lux
+    layer: 0
+  - __class: Entity
+    name: !<str> Environment Light
+    guid: {a: 11406181728386468509, b: 5972158861532600762}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 5}
+      - __class: Envmap
+        name: !<str> ""
+        guid: {a: 16737500510660696093, b: 7610174286501797273}
+        enabled: true
+        envmapLayers: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        specularEnvmap: {localId: 1, path: 00000000-0000-0000-0000-000000000800--00000000-0000-0000-0000-000000000800.texture}
+        IBLMode: true
+        intensity: 1
+        rotation: 0
+        tintColor: {r: 1, g: 1, b: 1, a: 1}
+    layer: 0
+  - __class: Entity
+    name: !<str> 2D Foreground
+    guid: {a: 4983710856324030124, b: 14854280101530276002}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 49}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 5543848458007671740, b: 6559902549204989860}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 9001
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: Other
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> 2D Camera
+    guid: {a: 5691438001373705982, b: 13961422145288540294}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 50}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 4979884309327072782, b: 6113004888195654585}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 20
+        fitMode:
+          __class: CameraFitMode
+          value: FILL
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> Cartooned Cutie
+    guid: {a: 4776300934991918040, b: 18134559502579032483}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 27}
+    layer: 0
+  - __class: Entity
+    name: !<str> GAN Camera
+    guid: {a: 5220554221103956154, b: 6441495877542095249}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 28}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 4806307758783917922, b: 10694359272761186439}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5280248011798054650, b: 2440722077999972276}
+          properties:
+            __class: Map
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 1
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> Cartooned Cutie
+    guid: {a: 5085011824085968506, b: 1342678897664834193}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 29}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 4737738258718511714, b: 4565798151375691432}
+        enabled: true
+        path: !<str> cartoonedbaby/cartoonedbaby.js
+        properties:
+          __class: Map
+          Channel: !<str> Texture
+          Intensity: 1
+          extraType: !<str> GanComponent
+          ganKey: !<str> cartoonedbaby
+          graphName: !<str> AlSubGraph_Fri17Oct2025110733GMT536tocb
+          nodeName: !<str> ""
+    layer: 0
+  - __class: Entity
+    name: !<str> Cartooned Cutie Distortion
+    guid: {a: 5507648882622625201, b: 5464226298509675415}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 30}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 4825601025537526252, b: 250977099032164232}
+        enabled: true
+        path: !<str> cartoonedbaby/cartoonedbaby.js
+        properties:
+          __class: Map
+          Channel: !<str> Distortion
+          Intensity: 1
+          extraType: !<str> GanComponent
+          ganKey: !<str> cartoonedbaby
+          graphName: !<str> AlSubGraph_Fri17Oct2025110733GMT536tocb
+          nodeName: !<str> ""
+    layer: 0
+  - __class: Entity
+    name: !<str> GAN Camera
+    guid: {a: 5693335483020800537, b: 8347962020309367984}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 26}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5555587608242817795, b: 254302199487294118}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 2
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> Cute Deer
+    guid: {a: 5594515420757186738, b: 1572688624821228422}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 34}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5459446927850017488, b: 1440159202734800059}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 1
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: PHYSICAL
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> 3D Face Binding Mesh
+    guid: {a: 5457089411257949961, b: 12455531727540406455}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 37}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4915027026048993532, b: 14712766174427947139}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 309e2288-143e-c045-6364-bc222793da4f--309e2288-143e-c045-6364-bc222793da4f.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: custom://b3cd6dd8-5103-d5b6-3b4d-01925abb31b3}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Antlers
+    guid: {a: 4811089113777557597, b: 4465046368971667081}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 39}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 5058727008941561362, b: 17440602122967911046}
+        enabled: true
+        path: !<str> js/FaceBindingV2.js
+        properties:
+          __class: Map
+          algNode: !<str> facefitting_3d_0
+          algType: 1
+          anchorIdx: 0
+          customAnchorOffset: {x: 0, y: 0, z: 0}
+          enableCustomInputTexture: false
+          extraType: !<str> FaceBindingV2JS
+          faceIdx: 0
+          graphName: !<str> AlSubGraph_Fri17Oct2025110733GMT539kna9
+          inputTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001e--00000000-0000-0000-0000-00000000001e.png}
+          jsAlgorithmSubgraph: !<str> "{\"nodes\":[{\"name\":\"blit_0\",\"type\":\"texture_blit\",\"config\":{\"size\":{\"width\":360,\"height\":640},\"keyMaps\":{}},\"enable\":true},{\"name\":\"face_0\",\"type\":\"face\",\"config\":{\"keyMaps\":{\"intParam\":{\"face_detect_ability\":256}}},\"enable\":true},{\"name\":\"facefitting_3d_0\",\"type\":\"facefitting_3d\",\"config\":{\"keyMaps\":{\"stringParam\":{\"model_name\":\"facecapture_3d\"}}},\"enable\":true}],\"links\":[{\"fromNode\":\"blit_0\",\"fromIndex\":0,\"toNode\":\"face_0\",\"toIndex\":0},{\"fromNode\":\"blit_0\",\"fromIndex\":0,\"toNode\":\"facefitting_3d_0\",\"toIndex\":0},{\"fromNode\":\"face_0\",\"fromIndex\":0,\"toNode\":\"facefitting_3d_0\",\"toIndex\":2}],\"type\":\"Default\",\"mode\":2,\"version\":\"1.0\"}"
+          physicalFovy: true
+    layer: 0
+  - __class: Entity
+    name: !<str> Antlers
+    guid: {a: 4876683591598340944, b: 12824976723900173718}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 40}
+    layer: 0
+  - __class: Entity
+    name: !<str> Antler_R
+    guid: {a: 4854168899540278596, b: 16475255919231384497}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 41}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5603925113407418799, b: 1711358357792366475}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 7942271c-5efa-e937-b487-671abe87fe22--7942271c-5efa-e937-b487-671abe87fe22.material}
+        sortingOrder: 2
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 331b35dc-d8ee-8338-a04e-daab1bb636dd--antler_R.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Antler_L
+    guid: {a: 5430570631724672318, b: 13976868020203160983}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 42}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5315228294026113215, b: 6664642374273378944}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 7942271c-5efa-e937-b487-671abe87fe22--7942271c-5efa-e937-b487-671abe87fe22.material}
+        sortingOrder: 3
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 331b35dc-d8ee-8338-a04e-daab1bb636dd--antler_L.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Contour
+    guid: {a: 5218054273630459518, b: 8549731870896965279}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 35}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5088236219487618191, b: 1731573976964554919}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000138--00000000-0000-0000-0000-000000000138.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-0000000000e6}
+        castShadow: false
+      - __class: EffectFaceMakeupFaceU
+        name: !<str> ""
+        guid: {a: 4756667382532469082, b: 18405329517264294816}
+        enabled: true
+        type:
+          __class: EffectFaceMakeupType
+          value: FACEU_MASK
+        dynamicRenderChain: false
+        faceIds: [0, 1, 2, 3, 4]
+        facemakeupEntityName: !<str> Contour
+        zPosition: 0
+        triggerLua: true
+        version: 1
+        sdkType: 2
+        useVideoTexture: false
+        useSegment: false
+        skipZeroOpacity: false
+        componentVersion: 3
+        maleOpacity: 1
+        femaleOpacity: 1
+        xoffset: 1
+        yoffset: 1
+    layer: 0
+  - __class: Entity
+    name: !<str> Spots
+    guid: {a: 5092298238357503248, b: 4490449121686732220}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 36}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 4910404149108554487, b: 13038433425930465428}
+        enabled: true
+        path: !<str> js/FaceBindingV2.js
+        properties:
+          __class: Map
+          algNode: !<str> facefitting_3d_0
+          algType: 4
+          anchorIdx: 0
+          customAnchorOffset: {x: 0, y: 0, z: 0}
+          enableCustomInputTexture: false
+          extraType: !<str> FaceBindingV2JS
+          faceIdx: 0
+          graphName: !<str> AlSubGraph_Fri17Oct2025110733GMT538rq6y
+          inputTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001e--00000000-0000-0000-0000-00000000001e.png}
+          jsAlgorithmSubgraph: !<str> "{\"nodes\":[{\"name\":\"blit_0\",\"type\":\"texture_blit\",\"config\":{\"size\":{\"width\":360,\"height\":640},\"keyMaps\":{}},\"enable\":true},{\"name\":\"face_0\",\"type\":\"face\",\"config\":{\"keyMaps\":{\"intParam\":{\"face_detect_ability\":256}}},\"enable\":true},{\"name\":\"facefitting_3d_0\",\"type\":\"facefitting_3d\",\"config\":{\"keyMaps\":{\"stringParam\":{\"model_name\":\"tt_facefitting_3d\"}}},\"enable\":true}],\"links\":[{\"fromNode\":\"blit_0\",\"fromIndex\":0,\"toNode\":\"face_0\",\"toIndex\":0},{\"fromNode\":\"blit_0\",\"fromIndex\":0,\"toNode\":\"facefitting_3d_0\",\"toIndex\":0},{\"fromNode\":\"face_0\",\"fromIndex\":0,\"toNode\":\"facefitting_3d_0\",\"toIndex\":2}],\"type\":\"Default\",\"mode\":2,\"version\":\"1.0\"}"
+          physicalFovy: true
+    layer: 0
+  - __class: Entity
+    name: !<str> Filter
+    guid: {a: 5404094779006156207, b: 9438607864621681071}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 32}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5159786711030191322, b: 6018005373643146376}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+      - __class: DynamicComponent
+        name: !<str> FilterV2
+        guid: {a: 5534401118486234872, b: 6352079692380217525}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4960333788187202544, b: 8881582991304573828}
+          properties:
+            __class: Map
+            brightness: 0
+            colorCorrEnabled: true
+            contrast: 0
+            exposure: 0
+            intensity: 1
+            lutEnabled: true
+            lutTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000026--00000000-0000-0000-0000-000000000026.png}
+            material: {localId: 1, path: 00000000-0000-0000-0000-000000000709--00000000-0000-0000-0000-000000000709.material}
+            saturation: 0
+            temperature: 0
+            tint: 0
+        enabled: true
+        className: !<str> FilterV2
+    layer: 0
+  - __class: Entity
+    name: !<str> Wireframe Glasses
+    guid: {a: 5222395272462314353, b: 1001552506091046824}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 7}
+      - __class: FaceCapture
+        name: !<str> ""
+        guid: {a: 5311696759210853177, b: 5149563038366888104}
+        enabled: true
+        faceid: 0
+        captureType:
+          __class: CaptureType
+          value: HUMAN
+        captureVersion:
+          __class: CaptureVersion
+          value: SOLVEPNP
+        alignoffset: {x: 0, y: 0}
+        alignz: 5
+        isGlobal: true
+        useSceneCameraFov: false
+        isPictureMode: false
+        isFaceCaptureEnable: true
+        calirateVersion:
+          __class: CalibrationType
+          value: V5
+        nearPlane: 0.1000000014901161
+        farPlane: 10000
+        useSceneCameraNearFar: false
+        behaviorWhenTrackerDisappear:
+          __class: BehaviorWhenTrackerDisappear
+          value: ALIGN_VISIBILITY_WITH_TRACKER
+        entityRotateType:
+          __class: EntityRotateType
+          value: ROTATE_AROUND_XYZ_AXIS
+    layer: 0
+  - __class: Entity
+    name: !<str> Head
+    guid: {a: 4765036184437385166, b: 5261601595582472598}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 8}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5304741896673916727, b: 2221508782821362067}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000071--00000000-0000-0000-0000-000000000071.material}
+        sortingOrder: 4
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-000000000005}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Wireframe Glasses Model
+    guid: {a: 4715886054718865522, b: 17993293880501653693}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 9}
+    layer: 0
+  - __class: Entity
+    name: !<str> SkeletonAndRenderRoot
+    guid: {a: 4984150637902521052, b: 3146954644811270583}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 10}
+    layer: 0
+  - __class: Entity
+    name: !<str> WireframeGlasses_Mesh
+    guid: {a: 4696636793497601497, b: 7426671910625679248}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 11}
+      - __class: MeshRenderer
+        name: !<str> mesh0_renderer
+        guid: {a: 4794793585125984526, b: 8580287757416552852}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 27ed1b7c-e4a6-904f-f7aa-02ac761cc89c--27ed1b7c-e4a6-904f-f7aa-02ac761cc89c.material}
+        sortingOrder: 6
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 30352aed-2962-0577-7a02-3b6a53f74783--WireframeGlasses_Mesh.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Baseball Caps（There are 4 different colors inside ）
+    guid: {a: 4893696615995142187, b: 17527344297920241037}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 12}
+    layer: 0
+  - __class: Entity
+    name: !<str> 3D Head
+    guid: {a: 5104540567276321744, b: 4749552064221385360}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 13}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5166464559045970218, b: 13214140310944832443}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 56a406a5-4832-0a2d-5382-9a7dad144a48--56a406a5-4832-0a2d-5382-9a7dad144a48.material}
+        sortingOrder: 5
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: custom://c92b3107-df8f-ea52-12a9-529977339a10}
+        castShadow: false
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 5684344440863997085, b: 8684567392502666377}
+        enabled: true
+        path: !<str> js/HeadShape.js
+        properties:
+          __class: Map
+          algType: 2
+          algoGraphName: !<str> AlSubGraph_Sat14Sep2024061204GMT141ho08
+          childAutoScale: true
+          extraType: !<str> HeadShape
+          faceIdx: 0
+          graphName: !<str> AlSubGraph_Fri17Oct2025110733GMT543m6hn
+          isSplitPosAndOffset: false
+          physicalFovy: true
+    layer: 0
+  - __class: Entity
+    name: !<str> cap_05
+    guid: {a: 4988887185171391442, b: 16317935610869657743}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 14}
+    layer: 0
+  - __class: Entity
+    name: !<str> SkeletonAndRenderRoot
+    guid: {a: 5729913750888861012, b: 6749669949652849840}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 15}
+    layer: 0
+  - __class: Entity
+    name: !<str> baseball_cap_white
+    guid: {a: 4792905136630250796, b: 17894411240133604246}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 16}
+    layer: 0
+  - __class: Entity
+    name: !<str> cap
+    guid: {a: 5712021616987586904, b: 6189912415285319044}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 17}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4809436801651426459, b: 6050548584006774697}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: ee873286-25c9-d7db-7995-9d78cbce9fba--ee873286-25c9-d7db-7995-9d78cbce9fba.material}
+        sortingOrder: 7
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 5d93e6ff-f252-1887-c5a1-1243030ba133--cap.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> bow_tie
+    guid: {a: 5153427671902938189, b: 3189972574363618178}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 18}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5182082757170699944, b: 6553147453304142014}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: ee873286-25c9-d7db-7995-9d78cbce9fba--ee873286-25c9-d7db-7995-9d78cbce9fba.material}
+        sortingOrder: 8
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 5d93e6ff-f252-1887-c5a1-1243030ba133--bow_tie.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> baseball_cap_black
+    guid: {a: 4700220016149057367, b: 16950981537428528312}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 19}
+    layer: 0
+  - __class: Entity
+    name: !<str> cap
+    guid: {a: 5639181473163670646, b: 1044152670133680000}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 20}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5713475259887999460, b: 6474909243522425783}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: dfd48021-f97a-090d-cac1-d379bd46f241--dfd48021-f97a-090d-cac1-d379bd46f241.material}
+        sortingOrder: 9
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 5d93e6ff-f252-1887-c5a1-1243030ba133--cap.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> bow_tie
+    guid: {a: 5455759985294713723, b: 3081888362415796389}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 21}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5603206630766096120, b: 13972759789565202853}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: dfd48021-f97a-090d-cac1-d379bd46f241--dfd48021-f97a-090d-cac1-d379bd46f241.material}
+        sortingOrder: 10
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 5d93e6ff-f252-1887-c5a1-1243030ba133--bow_tie.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> baseball_cap_light blue
+    guid: {a: 5064620599330847223, b: 14536739400123661500}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 22}
+    layer: 0
+  - __class: Entity
+    name: !<str> cap
+    guid: {a: 4692482052244879485, b: 3239926222928187555}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 23}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5293729526164023643, b: 4652671166839537064}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 6fc11d8f-fd77-6b4a-845d-9c97a5c67064--6fc11d8f-fd77-6b4a-845d-9c97a5c67064.material}
+        sortingOrder: 11
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 5d93e6ff-f252-1887-c5a1-1243030ba133--cap.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> bow_tie
+    guid: {a: 4805343487411448479, b: 13967868649502511752}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 24}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4713953870336712077, b: 3819934428459137964}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 6fc11d8f-fd77-6b4a-845d-9c97a5c67064--6fc11d8f-fd77-6b4a-845d-9c97a5c67064.material}
+        sortingOrder: 12
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 5d93e6ff-f252-1887-c5a1-1243030ba133--bow_tie.mesh}
+        castShadow: false
+    layer: 0
+visible: true
+config:
+  __class: Map
+  RTInputDeferredCopy: true
+msaa:
+  __class: MSAAMode
+  value: _4X
+jsScriptSystems:
+  - !<str> js/AmazingProRuntime.js
+  - !<str> js/Graph/GraphSystem.js
+  - !<str> js/JSAssetSystem.js
+  - !<str> js/MultiLangSupport.js
+  - !<str> js/FaceMaskTTControllerSystem.js
+  - !<str> js/AmazingProEditor.js
+enableMultiTouch: false
+enableLightMultiPass: false
+pixelLightCount: 4
+resourceRendererType:
+  __class: RendererType
+  value: Auto
+--- !Transform &2
+name: !<str> ""
+guid: {a: 14145000689903744101, b: 6111037265461598351}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 3}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &3
+name: !<str> ""
+guid: {a: 12629985132416961300, b: 14387677276955654788}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 2}
+  - {localId: 4}
+  - {localId: 5}
+  - {localId: 7}
+  - {localId: 12}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> ""
+guid: {a: 15367742060568528024, b: 10146237304508457363}
+enabled: true
+localPosition: {x: -30, y: 20, z: -20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 0.6123725, x: -0.3535534, y: -0.6123725, z: -0.3535534}
+parent: {localId: 3}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &5
+name: !<str> ""
+guid: {a: 2038139312557020282, b: 1886311758165782682}
+enabled: true
+localPosition: {x: 0, y: 30, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 0.7071069, x: 0, y: 0.7071067, z: 0}
+parent: {localId: 3}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &7
+name: !<str> ""
+guid: {a: 5469834426647746129, b: 10494320063796546949}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 2.4, y: 1, z: 1}
+localOrientation: {w: 0.9992154, x: 0.005231927, y: -0.000205563, z: 0.03925928}
+parent: {localId: 3}
+children:
+  - {localId: 8}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &8
+name: !<str> ""
+guid: {a: 5736574703351350985, b: 830068499292415935}
+enabled: true
+localPosition: {x: 3.080574, y: 3.72529e-08, z: -6.422443}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &9
+name: !<str> ""
+guid: {a: 5590107447203437678, b: 14117654261800304809}
+enabled: true
+localPosition: {x: -0.2644448, y: 2.661679, z: 2.131086}
+localScale: {x: 1.219312, y: 0.8279712, z: 0.5080467}
+localOrientation: {w: 0.999965, x: 0.005235853, y: 3.417069e-05, z: -0.006526069}
+parent: {localId: 13}
+children:
+  - {localId: 10}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &10
+name: !<str> SkeletonAndRenderRoot
+guid: {a: 4715575354118092399, b: 10558556108365299882}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 9}
+children:
+  - {localId: 11}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &11
+name: !<str> WireframeGlasses_Mesh
+guid: {a: 5047018932821240019, b: 4935948499819287484}
+enabled: true
+localPosition: {x: 0.6005429, y: -1.632242, z: 4.007488}
+localScale: {x: 0.8943842, y: 0.8943842, z: 0.8943842}
+localOrientation: {w: 0.9998409, x: -0.01784166, y: -5.907761e-09, z: 9.889507e-09}
+parent: {localId: 10}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &12
+name: !<str> ""
+guid: {a: 5358931230433847549, b: 5699925331750320265}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 3}
+children:
+  - {localId: 13}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &13
+name: !<str> ""
+guid: {a: 5689576063611989534, b: 15234205805910137994}
+enabled: true
+localPosition: {x: 0, y: 0, z: -4.11601}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 12}
+children:
+  - {localId: 9}
+  - {localId: 14}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &14
+name: !<str> ""
+guid: {a: 4697788575429906060, b: 11445880259685265821}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 13}
+children:
+  - {localId: 15}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &15
+name: !<str> SkeletonAndRenderRoot
+guid: {a: 5003552452731602756, b: 8795930162849104790}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 14}
+children:
+  - {localId: 16}
+  - {localId: 19}
+  - {localId: 22}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &16
+name: !<str> baseball_cap
+guid: {a: 5035713877773278011, b: 8586086453329621146}
+enabled: true
+localPosition: {x: 0.01066494, y: 9.445102, z: -0.9935648}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 15}
+children:
+  - {localId: 17}
+  - {localId: 18}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &17
+name: !<str> cap
+guid: {a: 4913030703029298791, b: 659174438616636086}
+enabled: true
+localPosition: {x: -0.01469949, y: -7.455797, z: 2.802865}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 16}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &18
+name: !<str> bow_tie
+guid: {a: 5059233221595464359, b: 551097554109468307}
+enabled: true
+localPosition: {x: -0.01469949, y: -7.455797, z: 2.802865}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 16}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &19
+name: !<str> baseball_cap
+guid: {a: 5483272086053089773, b: 15058578817926385291}
+enabled: true
+localPosition: {x: 0.01066494, y: 9.445102, z: -0.9935648}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 15}
+children:
+  - {localId: 20}
+  - {localId: 21}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &20
+name: !<str> cap
+guid: {a: 4730899236821242165, b: 11007285028048746412}
+enabled: true
+localPosition: {x: -0.01469949, y: -7.455797, z: 2.802865}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 19}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &21
+name: !<str> bow_tie
+guid: {a: 5471279990062726871, b: 4890363820131008184}
+enabled: true
+localPosition: {x: -0.01469949, y: -7.455797, z: 2.802865}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 19}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &22
+name: !<str> baseball_cap
+guid: {a: 5328293144889670534, b: 2167575066320418464}
+enabled: true
+localPosition: {x: 0.01066494, y: 9.445102, z: -0.9935648}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 15}
+children:
+  - {localId: 23}
+  - {localId: 24}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &23
+name: !<str> cap
+guid: {a: 4950779299804399762, b: 7150382537193705396}
+enabled: true
+localPosition: {x: -0.01469949, y: -7.455797, z: 2.802865}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 22}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &24
+name: !<str> bow_tie
+guid: {a: 5722189364645778394, b: 4006825106505211020}
+enabled: true
+localPosition: {x: -0.01469949, y: -7.455797, z: 2.802865}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 22}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &25
+name: !<str> ""
+guid: {a: 5693296706432115150, b: 311999990648025515}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 26}
+  - {localId: 27}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &26
+name: !<str> ""
+guid: {a: 4956715792338662302, b: 12646468231545323651}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 25}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &27
+name: !<str> ""
+guid: {a: 4737866906663463888, b: 12128275228063032206}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 25}
+children:
+  - {localId: 28}
+  - {localId: 29}
+  - {localId: 30}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &28
+name: !<str> ""
+guid: {a: 4816740716956016757, b: 6055902806764714659}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 27}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &29
+name: !<str> ""
+guid: {a: 4732777180598431984, b: 7947952790029584272}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 27}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &30
+name: !<str> ""
+guid: {a: 5149373732526989021, b: 9838458067887660968}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 27}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &31
+name: !<str> ""
+guid: {a: 5539275495320751707, b: 5823375790444123067}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 32}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &32
+name: !<str> ""
+guid: {a: 4857220900221611905, b: 7028828737013464759}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 31}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &33
+name: !<str> ""
+guid: {a: 5300722132468523637, b: 4791466285818932157}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 34}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &34
+name: !<str> ""
+guid: {a: 5363552954691726241, b: 2883033032864161700}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 33}
+children:
+  - {localId: 35}
+  - {localId: 36}
+  - {localId: 39}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &35
+name: !<str> ""
+guid: {a: 4795767011289417128, b: 2651682526839537822}
+enabled: true
+localPosition: {x: -2.429039e-05, y: 0.2020043, z: -59.28923}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 34}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &36
+name: !<str> ""
+guid: {a: 4641366400810120934, b: 9857637370993317821}
+enabled: true
+localPosition: {x: 0, y: -4.235684, z: -40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 34}
+children:
+  - {localId: 37}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &37
+name: !<str> ""
+guid: {a: 4927204435809613188, b: 7191005499680370826}
+enabled: true
+localPosition: {x: -1.1203, y: -1.79588, z: -5.486427}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 36}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &39
+name: !<str> ""
+guid: {a: 5116820459604692628, b: 18378413119539853700}
+enabled: true
+localPosition: {x: 0, y: 0, z: -40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 34}
+children:
+  - {localId: 40}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &40
+name: !<str> ""
+guid: {a: 4635435775178186312, b: 11945444729179806612}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 39}
+children:
+  - {localId: 41}
+  - {localId: 42}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &41
+name: !<str> ""
+guid: {a: 5405215452169306345, b: 12044317132895303585}
+enabled: true
+localPosition: {x: -5, y: 10, z: -2}
+localScale: {x: 0.8, y: 0.8, z: 0.8}
+localOrientation: {w: 0.8913287, x: 0.003899941, y: 0.3896186, z: 0.2317657}
+parent: {localId: 40}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &42
+name: !<str> ""
+guid: {a: 5620159582032716569, b: 6166389117344979110}
+enabled: true
+localPosition: {x: 5, y: 10, z: -2}
+localScale: {x: 0.8, y: 0.8, z: 0.8}
+localOrientation: {w: 0.8913287, x: 0.003899941, y: -0.3896186, z: -0.2317657}
+parent: {localId: 40}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &49
+name: !<str> ""
+guid: {a: 5495042006547630012, b: 2083643708059412404}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 50}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &50
+name: !<str> ""
+guid: {a: 5046312569118414372, b: 12516339250777060503}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 49}
+mobility:
+  __class: Mobility
+  value: Dynamic

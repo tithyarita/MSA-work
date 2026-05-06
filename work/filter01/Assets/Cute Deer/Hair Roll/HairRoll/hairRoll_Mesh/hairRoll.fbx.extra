@@ -1,0 +1,64 @@
+[
+  {
+    "guid": {
+      "a": "0b69eec5-08f8-f2fb-10c4-8559cf8c986e",
+      "b": ""
+    },
+    "extraType": "ResItemFbxAsset",
+    "name": "hairRoll",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.2.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Model",
+    "importVertexColor": false,
+    "importBlendshape": true,
+    "importAnimation": true,
+    "importVertexAnimation": true,
+    "importNormalTangentBinormal": true,
+    "regenerateNormalTangentBinormal": true,
+    "importCamera": false,
+    "importLights": false,
+    "optimizeAnimation": false,
+    "convertMetersToCentimeters": false,
+    "castShadow": false,
+    "rigMatchArray": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "needAutoRigMatch": true,
+    "assetPackageID": "7403633315028140049",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7403633315028140049\\HairRoll\\hairRoll_Mesh\\hairRoll.fbx",
+    "materialsGUIDs": [
+      "dd84d9b0-5be1-91f3-6251-f84f276495f8",
+      "9efb54dc-1e61-6ad3-1b39-3f1b69713400",
+      "610f0c60-604a-dfde-fe23-6f2961ab7e58"
+    ],
+    "meshGUIDs": [
+      "06517144-42f1-ad28-f399-41db1c7b9378",
+      "d5396916-f622-864f-a31a-b1917fb860d6",
+      "6b27e416-8fe3-69ff-d6f3-2b57f6e04be7"
+    ],
+    "animazGUIDs": [],
+    "animazExtras": []
+  }
+]

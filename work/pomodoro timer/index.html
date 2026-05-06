@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="box1" id="mainPage">
+        <span class="exit-btn" onclick="closeAll()">&times;</span>
+
+
+        <h1 class="focus">Focus Time</h1>
+        <p>Start Your Working Time To Be Success...</p>
+        <div class="box2">
+            <video src="img/vdo1.mp4" autoplay muted loop></video>
+        </div>
+        <button class="btn1" id="startBtn">START</button>
+    </div>
+    <div class="box1" id="secondPage" style="display:none;">
+        <span class="exit-btn" onclick="closeAll()">&times;</span>
+        <h1 class="time">Timer</h1>
+        <p>How many minutes do you want to work, cutie?</p>
+        <div class="box3"></div>
+        <button class="btn2" id="setTimeBtn">SET TIME</button>
+        <!-- <button class="btn2" id="backBtn">BACK</button> -->
+    </div>
+    <div class="box1" id="thirdPage" style="display:none;">
+        <span class="exit-btn" onclick="closeAll()">&times;</span>
+        <span class="close" id="closeModal" style="display:none;">&times;</span>
+        <h2 class="modal-title">Select Time</h2>
+        <div class="time-picker">
+            <div class="picker-column">
+                <span class="picker-label">Hour</span>
+                <select id="hourSelect" class="picker-select" size="6">
+                    <!-- Hour options will be added by JS -->
+                </select>
+            </div>
+            <div class="picker-column">
+                <span class="picker-label">Minute</span>
+                <select id="minuteSelect" class="picker-select" size="6">
+                    <!-- Minute options will be added by JS -->
+                </select>
+            </div>
+        </div>
+        <div class="modal-buttons">
+            <button class="btn3" id="confirmTimeBtn">CONFIRM</button>
+            <button class="btn4" id="cancelTimeBtn">CANCEL</button>
+
+        </div>
+    </div>
+    <div class="box1" id="fourthPage" style="display:none;">
+        <span class="exit-btn" onclick="closeAll()">&times;</span>
+        <div class="dream">Dream Big & Work Hard</div>
+        <p class="step">Keep going! You’ve come a long way.</p>
+        <button class="icon-btn" onclick="openImageSelect()">
+            <i class="fa-solid fa-image"></i>
+        </button>
+
+        <div class="box4">
+
+            <img id="selectedImage" src="img/img1.gif">
+        </div>
+        <h1 class="timer"></h1>
+
+        <div class="btn5" id="finishbtn">Finish</div>
+        <!-- <button class="btn2" id="backBtn">BACK</button> -->
+    </div>
+    <div class="box1" id="imageSelectPage" style="display:none;">
+        <button class="back" id="backFromSelectBtn">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+
+        <h1 class="time">Choose Your Favorite Image</h1>
+        <div class="image-options">
+            <img src="img/img2.gif" class="option-img" onclick="selectImage('img/img2.gif')">
+            <img src="img/img3.gif" class="option-img" onclick="selectImage('img/img3.gif')">
+            <img src="img/img4.gif" class="option-img" onclick="selectImage('img/img4.gif')">
+            <img src="img/img5.gif" class="option-img" onclick="selectImage('img/img5.gif')">
+            <img src="img/img6.gif" class="option-img" onclick="selectImage('img/img6.gif')">
+            <img src="img/img7.gif" class="option-img" onclick="selectImage('img/img7.gif')">
+            <img src="img/img8.gif" class="option-img" onclick="selectImage('img/img8.gif')">
+            <img src="img/img9.gif" class="option-img" onclick="selectImage('img/img9.gif')">
+            <img src="img/img10.gif" class="option-img" onclick="selectImage('img/img10.gif')">
+            <img src="img/img11.gif" class="option-img" onclick="selectImage('img/img11.gif')">
+            <img src="img/img12.gif" class="option-img" onclick="selectImage('img/img12.gif')">
+            <img src="img/img13.gif" class="option-img" onclick="selectImage('img/img13.gif')">
+
+        </div>
+    </div>
+    <!-- Custom confirmation modal -->
+    <div id="workConfirmModal" class="modal">
+        <div class="modal-content">
+            <p>Have you already finished your work day?</p>
+            <div class="modal-buttons">
+                <button class="btn3" id="yesBtn">YES</button>
+                <button class="btn4" id="noBtn">NO</button>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <audio id="clickSound" src="img/mouse-click.mp3"></audio>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

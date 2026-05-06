@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "cd503a06-ee40-3824-827b-c5d125df9684",
+      "b": ""
+    },
+    "extraType": "JSAssetHead3D",
+    "name": "Sparkles_3D Face Binding Mesh",
+    "expandInPanel": false,
+    "fillEyes": true,
+    "fillMouth": true,
+    "faceIndex": 0,
+    "reCalculateNormal": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Mesh",
+    "assetPackageID": "7501073487034040336",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7501073487034040336\\Meshes\\Sparkles_3D Face Binding Mesh.faceJSA"
+  }
+]

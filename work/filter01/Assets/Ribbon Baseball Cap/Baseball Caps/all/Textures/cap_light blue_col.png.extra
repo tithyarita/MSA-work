@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "591bd334-aefc-55e3-35cf-35be93b4080e",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "cap_light blue_col",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "assetPackageID": "7414397535080415248",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7414397535080415248\\Baseball Caps\\all\\Textures\\cap_light blue_col.png"
+  }
+]

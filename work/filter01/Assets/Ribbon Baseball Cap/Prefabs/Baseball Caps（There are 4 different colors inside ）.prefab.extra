@@ -1,0 +1,886 @@
+[
+  {
+    "guid": {
+      "a": "9d026691-dab1-340a-9734-5d5ef78e20d2",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "Baseball Caps（There are 4 different colors inside ）",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "1.0.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "relatedResourceGuids": [
+      "56a406a5-4832-0a2d-5382-9a7dad144a48",
+      "67b7188c-e0d7-ded5-2d4f-071e6dc9aa3c",
+      "60e7682f-396b-f774-880f-001c2312e8ce",
+      "4a0aa7d8-fb7c-b261-fb50-e8c7e590b440",
+      "5d93e6ff-f252-1887-c5a1-1243030ba133",
+      "ee873286-25c9-d7db-7995-9d78cbce9fba",
+      "7370a942-c005-0e20-d911-4942e88566fc",
+      "dfd48021-f97a-090d-cac1-d379bd46f241",
+      "a5ee3c73-1ec6-f663-4986-6686779d70fb",
+      "6fc11d8f-fd77-6b4a-845d-9c97a5c67064",
+      "591bd334-aefc-55e3-35cf-35be93b4080e"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "4266d911-a3e8-b51e-5dc1-3cf4ea49e178",
+          "b": ""
+        },
+        "objGuid": "Guid(5741691694283503241, 17045722268970456753)",
+        "extraType": "Entity",
+        "name": "Baseball Caps（There are 4 different colors inside ）",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "3bb5f265-2d51-434b-0295-42f83ab7bdbf",
+          "b": ""
+        },
+        "objGuid": "Guid(5623324820122206187, 17263139416178125492)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "69a171ac-0286-51a3-55ae-77c355efbba6",
+          "b": ""
+        },
+        "objGuid": "Guid(5541366484608825191, 12517544788766694812)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "bcc5572c-0445-0bc3-82f3-5bcf0524ef62",
+          "b": ""
+        },
+        "objGuid": "Guid(5267723365224968480, 17377766572910307750)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "aedfcf6b-ca32-bbff-ff88-758c6d509358",
+          "b": ""
+        },
+        "objGuid": "Guid(5738928604392764622, 3802071557303518096)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "cddd583d-0636-9c2d-465c-1dc101d0c014",
+          "b": ""
+        },
+        "objGuid": "Guid(4672846729206159600, 6648867101358195386)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "c46a3f80-10c9-d17f-6a73-a57abd8fe825",
+          "b": ""
+        },
+        "objGuid": "Guid(5338079590708351153, 6447303548291488647)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "c875e391-1787-f1f8-9c6f-734f7947bae2",
+          "b": ""
+        },
+        "objGuid": "Guid(5211666508084406499, 18428832915287799946)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "6ae6e3df-9789-e0e4-70bb-86cf39a6490b",
+          "b": ""
+        },
+        "objGuid": "Guid(4654015951248552143, 5581942097152666038)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "c9be192a-469a-030c-73b0-021aba67e0a9",
+          "b": ""
+        },
+        "objGuid": "Guid(4849733385676250821, 8698790633830784702)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "50d8936d-d77a-9ec7-72a7-0c76c336653a",
+          "b": ""
+        },
+        "objGuid": "Guid(4619159620435349003, 9517631300125524669)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "81c75ce5-6300-43bb-72d4-3ac2b6082275",
+          "b": ""
+        },
+        "objGuid": "Guid(5372176398641665199, 8664864268058455950)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "fed837fa-c96f-ca90-2509-a521ad075a6d",
+          "b": ""
+        },
+        "objGuid": "Guid(4771179293083520246, 99365742401794433)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "22f53d79-a6bd-1fd3-46e2-3a1915b14984",
+          "b": ""
+        },
+        "objGuid": "Guid(5009962620914768410, 2137648556228920963)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "f3b8ac40-b35f-cd54-e3bc-b5804d507219",
+          "b": ""
+        },
+        "objGuid": "Guid(4940676850420440551, 7723437467668020887)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "ff556ab1-3902-8b28-285f-c28e76a1232f",
+          "b": ""
+        },
+        "objGuid": "Guid(4737622239916191044, 3626959353585754269)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "c551bc26-68d5-abf5-b09d-db43f4bbfefe",
+          "b": ""
+        },
+        "objGuid": "Guid(4702612002144942180, 6204263971599107772)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "6b50f94e-effd-6729-4d1d-b6e151566ac6",
+          "b": ""
+        },
+        "objGuid": "Guid(4981682991053730294, 6636622356216471473)",
+        "extraType": "Entity",
+        "name": "3D Head",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "ab6154dc-3503-5418-a8ac-530bfed9444f",
+          "b": ""
+        },
+        "objGuid": "Guid(5471792391757888432, 17298910382639297928)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0,
+        "mesh": "67b7188c-e0d7-ded5-2d4f-071e6dc9aa3c"
+      },
+      {
+        "guid": {
+          "a": "187c05d1-06e2-17ae-1975-b83d9539478c",
+          "b": ""
+        },
+        "objGuid": "Guid(5439327566141685047, 14132966779245664183)",
+        "extraType": "HeadShape",
+        "name": "3D Head Binding",
+        "rttiType": "JSScriptComponent",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true
+      },
+      {
+        "guid": {
+          "a": "8f39ff88-b80d-eb54-8bb1-dd25ae3bf308",
+          "b": ""
+        },
+        "objGuid": "Guid(4920103686456060514, 5075084006317083832)",
+        "extraType": "Entity",
+        "name": "cap_05",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "5a5ff372-5cad-e03e-1c8e-0783cd3f9dfd",
+          "b": ""
+        },
+        "objGuid": "Guid(5705027524054869748, 5514669739328902310)",
+        "extraType": "Entity",
+        "name": "SkeletonAndRenderRoot",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "fbx_root",
+        "isAnimatorBound": false,
+        "modelGUID": "6df60b10-6a95-b069-4238-14e04bdc536e",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "083b7953-384c-03fe-1a82-cbbee6f62a4b",
+          "b": ""
+        },
+        "objGuid": "Guid(4732143041887417947, 15854263374553124024)",
+        "extraType": "Entity",
+        "name": "baseball_cap_blue",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "fce45607-2c5c-8f6d-7a1e-68ab32810463",
+          "b": ""
+        },
+        "objGuid": "Guid(5119105727032710784, 9535832407599926193)",
+        "extraType": "Entity",
+        "name": "cap",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "6bfe8e8a-86ae-04bb-4043-02ff36e5ed88",
+          "b": ""
+        },
+        "objGuid": "Guid(4957686486857626721, 13560884730157310889)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "f3547d82-d5ed-a2f8-a168-cd5b4744589d",
+          "b": ""
+        },
+        "objGuid": "Guid(5342471194457894750, 4735205566922928313)",
+        "extraType": "Entity",
+        "name": "bow_tie",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "bdf6cdfd-e796-7ca4-8253-8953a730a625",
+          "b": ""
+        },
+        "objGuid": "Guid(4990972644457896095, 11274569555526116766)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "9c84f435-0bdd-8322-98a1-1b42950e7131",
+          "b": ""
+        },
+        "objGuid": "Guid(5055414293265245800, 1129444307216306595)",
+        "extraType": "Entity",
+        "name": "baseball_cap_white",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "7e2187b7-e84a-4517-7139-96d0851bebe1",
+          "b": ""
+        },
+        "objGuid": "Guid(5717113407244305812, 7054469489246255515)",
+        "extraType": "Entity",
+        "name": "cap",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "03c94cbe-b7a8-5ae3-bb44-4748429ba95d",
+          "b": ""
+        },
+        "objGuid": "Guid(5502116687227311795, 4322227447383107222)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "8cd43d38-69fa-427a-4215-a24585786689",
+          "b": ""
+        },
+        "objGuid": "Guid(5502373044768941635, 12746054600392554126)",
+        "extraType": "Entity",
+        "name": "bow_tie",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "48812050-5c94-bda1-c626-d26382df04ed",
+          "b": ""
+        },
+        "objGuid": "Guid(5724160349226830892, 11608828302321112756)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "380eb45d-3fea-b224-70e2-30c86c103c31",
+          "b": ""
+        },
+        "objGuid": "Guid(5215901787276289928, 3223955042521737658)",
+        "extraType": "Entity",
+        "name": "baseball_cap_black",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "b5bdd6ae-a6e2-5c6e-99c1-6c1ff6c5cb14",
+          "b": ""
+        },
+        "objGuid": "Guid(4896310343657129011, 12659156699730975398)",
+        "extraType": "Entity",
+        "name": "cap",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "e0bdb4da-51dc-04a9-b796-2b380aaf33c9",
+          "b": ""
+        },
+        "objGuid": "Guid(5513853877276489809, 4312016722023359665)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "f217d894-077c-e7fe-3440-56bd7c5df659",
+          "b": ""
+        },
+        "objGuid": "Guid(5553340371403562507, 556623946385212092)",
+        "extraType": "Entity",
+        "name": "bow_tie",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "b9775923-0fa2-5867-93f6-bef187d55dbb",
+          "b": ""
+        },
+        "objGuid": "Guid(5214753547587576360, 16759651504249552811)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "7524ae1d-9feb-eb24-3169-560f98e3bd02",
+          "b": ""
+        },
+        "objGuid": "Guid(4704314074735155255, 5988043402638172329)",
+        "extraType": "Entity",
+        "name": "baseball_cap_light blue",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "08a9be9e-a4ea-84ef-4e5d-a020cab4e88e",
+          "b": ""
+        },
+        "objGuid": "Guid(4971598461235755564, 11491751684085443474)",
+        "extraType": "Entity",
+        "name": "cap",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "c5fd9471-fcc1-194a-f6fb-0b59727a4e6b",
+          "b": ""
+        },
+        "objGuid": "Guid(5013364869449549364, 1880619226872385192)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "a573b232-2149-6154-5385-b4b2d2604d94",
+          "b": ""
+        },
+        "objGuid": "Guid(5389940184538562892, 11581992495673989761)",
+        "extraType": "Entity",
+        "name": "bow_tie",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "111096f9-beb4-23e9-e097-23d4173e9e91",
+          "b": ""
+        },
+        "objGuid": "Guid(5443231841217196451, 10837455112989316000)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      }
+    ],
+    "effectNodeType": 5,
+    "dependencyData": [
+      {
+        "camData": {
+          "layerVisibleMask": "numbits:64; numblock:2; hexadecimal:0x0 1 ",
+          "far": 1000,
+          "near": 0.10000000149011612,
+          "clearColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "clearType": 2,
+          "fov": 60,
+          "alwaysClear": true,
+          "type": 0,
+          "renderOrder": 0,
+          "orthoHeight": 1,
+          "viewport": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "transformData": {
+          "localScale": [
+            1,
+            1,
+            1
+          ],
+          "localRotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "localPosition": [
+            0,
+            0,
+            40
+          ]
+        }
+      }
+    ]
+  }
+]

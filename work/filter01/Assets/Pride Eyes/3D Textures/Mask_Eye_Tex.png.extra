@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "ee949995-ce69-72b2-c6ea-83db827d26d6",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Mask_Eye_Tex",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "assetPackageID": "7501073487034040336",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7501073487034040336\\3D Textures\\Mask_Eye_Tex.png"
+  }
+]

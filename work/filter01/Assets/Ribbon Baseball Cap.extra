@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "0e99e7e7-e43f-8479-34d8-087c00441af3",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Ribbon Baseball Cap",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

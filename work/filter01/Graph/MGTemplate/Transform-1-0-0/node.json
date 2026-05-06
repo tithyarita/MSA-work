@@ -1,0 +1,125 @@
+{
+	"id": "ec2cdf59-5b31-b64e-bbc1-9dcf1b45f555",
+	"name": "Transform",
+	"category": "Vector Operations",
+	"inputs": [
+		{
+			"name": "Source",
+			"description": "The source space to convert from",
+			"type": "Vector4f",
+			"displayType": "Vec4",
+			"nameKey": "mg_transform_input_source",
+			"descriptionKey": "mg_transform_input_source_description",
+			"displayTypeKey": "graph_type_vec4"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Target",
+			"description": "The target space to convert to",
+			"type": "Vector4f",
+			"displayType": "Vec4",
+			"nameKey": "mg_transform_output_target",
+			"descriptionKey": "mg_transform_output_target_description",
+			"displayTypeKey": "graph_type_vec4"
+		}
+	],
+	"description": "Converts a vector from source space to target space, including local, world, view, clip, and tangent space",
+	"supportedInputs": [
+		{
+			"in": [
+				"Vector3f"
+			],
+			"out": [
+				"Vector3f"
+			]
+		},
+		{
+			"in": [
+				"Vector4f"
+			],
+			"out": [
+				"Vector4f"
+			]
+		}
+	],
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.0",
+	"nameKey": "mg_transform_name",
+	"categoryKey": "mg_category_vector_operations",
+	"descriptionKey": "mg_transform_description",
+	"nodeSettingConfig": {
+		"sections": [
+			{
+				"section": "General",
+				"sectionKey": "mgparam_section_general",
+				"properties": [
+					{
+						"property": "Source Space",
+						"propertyType": "StringList",
+						"propertyKey": "mg_transform_setting_general_source_space",
+						"defaultValue": "Local",
+						"propertyAttribute": {
+							"option": [
+								{
+									"key": "mg_transform_setting_general_source_space_stringlist_local",
+									"value": "Local"
+								},
+								{
+									"key": "mg_transform_setting_general_source_space_stringlist_tangent",
+									"value": "Tangent"
+								},
+								{
+									"key": "mg_transform_setting_general_source_space_stringlist_world",
+									"value": "World"
+								},
+								{
+									"key": "mg_transform_setting_general_source_space_stringlist_view",
+									"value": "View"
+								},
+								{
+									"key": "mg_transform_setting_general_source_space_stringlist_clip",
+									"value": "Clip"
+								}
+							]
+						}
+					},
+					{
+						"property": "Target Space",
+						"propertyType": "StringList",
+						"propertyKey": "mg_transform_setting_general_target_space",
+						"defaultValue": "World",
+						"propertyAttribute": {
+							"option": [
+								{
+									"key": "mg_transform_setting_general_target_space_stringlist_local",
+									"value": "Local"
+								},
+								{
+									"key": "mg_transform_setting_general_target_space_stringlist_tangent",
+									"value": "Tangent"
+								},
+								{
+									"key": "mg_transform_setting_general_target_space_stringlist_world",
+									"value": "World"
+								},
+								{
+									"key": "mg_transform_setting_general_target_space_stringlist_view",
+									"value": "View"
+								},
+								{
+									"key": "mg_transform_setting_general_target_space_stringlist_clip",
+									"value": "Clip"
+								}
+							]
+						}
+					}
+				]
+			}
+		]
+	}
+}

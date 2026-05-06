@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "571a19b6-63e7-bb8f-de4c-91c0804d5eb0",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Generative Effects",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

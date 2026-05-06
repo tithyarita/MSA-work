@@ -1,0 +1,93 @@
+{
+	"id": "5fe7bb0b-b878-d477-d87a-ef39515944eb",
+	"name": "Component Mask",
+	"category": "Vector Operations",
+	"inputs": [
+		{
+			"name": "Vector",
+			"description": "The input vector",
+			"type": "Vector4f",
+			"displayType": "Vec4",
+			"nameKey": "mg_component_mask_input_vector",
+			"descriptionKey": "mg_component_mask_input_vector_description",
+			"displayTypeKey": "graph_type_vec4"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The x, y components of the input vector",
+			"type": "Vector2f",
+			"displayType": "Vec2",
+			"nameKey": "mg_component_mask_output_result",
+			"descriptionKey": "mg_component_mask_output_result_description",
+			"displayTypeKey": "graph_type_vec2"
+		}
+	],
+	"description": "Returns the x,y components of a vector",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.0",
+	"nameKey": "mg_component_mask_name",
+	"categoryKey": "mg_category_vector_operations",
+	"descriptionKey": "mg_component_mask_description",
+	"nodeSettingConfig": {
+		"sections": [
+			{
+				"section": "General",
+				"sectionKey": "mgparam_section_general",
+				"properties": [
+					{
+						"property": "Input type",
+						"propertyType": "StringList",
+						"propertyKey": "mg_component_mask_setting_general_input_type",
+						"defaultValue": "Vector4f",
+						"propertyAttribute": {
+							"option": [
+								{
+									"key": "mg_component_mask_setting_general_input_type_stringlist_vector4f",
+									"value": "Vector4f"
+								},
+								{
+									"key": "mg_component_mask_setting_general_input_type_stringlist_vector3f",
+									"value": "Vector3f"
+								},
+								{
+									"key": "mg_component_mask_setting_general_input_type_stringlist_vector2f",
+									"value": "Vector2f"
+								}
+							]
+						}
+					},
+					{
+						"property": "R",
+						"propertyType": "Checkbox",
+						"propertyKey": "mg_component_mask_setting_general_r",
+						"defaultValue": true
+					},
+					{
+						"property": "G",
+						"propertyType": "Checkbox",
+						"propertyKey": "mg_component_mask_setting_general_g",
+						"defaultValue": true
+					},
+					{
+						"property": "B",
+						"propertyType": "Checkbox",
+						"propertyKey": "mg_component_mask_setting_general_b",
+						"defaultValue": false
+					},
+					{
+						"property": "A",
+						"propertyType": "Checkbox",
+						"propertyKey": "mg_component_mask_setting_general_a",
+						"defaultValue": false
+					}
+				]
+			}
+		]
+	}
+}

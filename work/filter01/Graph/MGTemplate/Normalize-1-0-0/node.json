@@ -1,0 +1,47 @@
+{
+	"id": "79c4be8e-4d75-80a6-6814-d71b589366f2",
+	"name": "Normalize",
+	"category": "Vector Operations",
+	"inputs": [
+		{
+			"name": "Value",
+			"description": "The input vector or float",
+			"type": "Vector3f",
+			"displayType": "Vec3",
+			"nameKey": "mg_normalize_input_value",
+			"descriptionKey": "mg_normalize_input_value_description",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The normalized vector",
+			"type": "Vector3f",
+			"displayType": "Vec3",
+			"nameKey": "mg_normalize_output_result",
+			"descriptionKey": "mg_normalize_output_result_description",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"description": "Normalizes the input vector by returning a vector with the same direction as the input and a length of 1",
+	"supportedInputs": [
+		{
+			"in": [
+				"genType"
+			],
+			"out": [
+				"genType"
+			]
+		}
+	],
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.0",
+	"nameKey": "mg_normalize_name",
+	"categoryKey": "mg_category_vector_operations",
+	"descriptionKey": "mg_normalize_description"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "a89761bb-6f21-7b49-4793-24720e3fe434",
+      "b": ""
+    },
+    "extraType": "JSAssetHead3D",
+    "name": "Glitter_3D Face Binding Mesh",
+    "expandInPanel": false,
+    "fillEyes": true,
+    "fillMouth": true,
+    "faceIndex": 0,
+    "reCalculateNormal": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Mesh",
+    "assetPackageID": "7501073487034040336",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7501073487034040336\\Meshes\\Glitter_3D Face Binding Mesh.faceJSA"
+  }
+]

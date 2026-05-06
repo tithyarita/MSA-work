@@ -1,0 +1,17 @@
+[
+  {
+    "guid": {
+      "a": "57d96304-6caa-3ac5-b7b3-e8d708d6c0a3",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderVulkan (1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "assetPackageID": "7410389735979352080",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7410389735979352080\\Generative Effects\\Cartooned Cutie(1).algo.folder\\shaderVulkan"
+  }
+]

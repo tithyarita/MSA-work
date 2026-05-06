@@ -1,0 +1,164 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 4933310090595664943, b: 15779098888270871444}
+entities:
+  - __class: Entity
+    name: !<str> Wireframe Glasses
+    guid: {a: 5203723371524109216, b: 16244696613193393797}
+    selfvisible: true
+    components:
+      - {localId: 2}
+      - __class: FaceCapture
+        name: !<str> ""
+        guid: {a: 5030074288287277682, b: 11947064480009818551}
+        enabled: true
+        faceid: 0
+        captureType:
+          __class: CaptureType
+          value: HUMAN
+        captureVersion:
+          __class: CaptureVersion
+          value: SOLVEPNP
+        alignoffset: {x: 0, y: 0}
+        alignz: 5
+        isGlobal: true
+        useSceneCameraFov: false
+        isPictureMode: false
+        isFaceCaptureEnable: true
+        calirateVersion:
+          __class: CalibrationType
+          value: V5
+        nearPlane: 0.1000000014901161
+        farPlane: 10000
+        useSceneCameraNearFar: false
+        behaviorWhenTrackerDisappear:
+          __class: BehaviorWhenTrackerDisappear
+          value: ALIGN_VISIBILITY_WITH_TRACKER
+        entityRotateType:
+          __class: EntityRotateType
+          value: ROTATE_AROUND_XYZ_AXIS
+    layer: 0
+  - __class: Entity
+    name: !<str> Head
+    guid: {a: 4658721795355650259, b: 9516394336106438286}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5696223758363316671, b: 13508922764936215727}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000071--00000000-0000-0000-0000-000000000071.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-000000000005}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Wireframe Glasses Model
+    guid: {a: 5223809635278692408, b: 9004493164677145767}
+    selfvisible: true
+    components:
+      - {localId: 4}
+    layer: 0
+  - __class: Entity
+    name: !<str> SkeletonAndRenderRoot
+    guid: {a: 5225793734978106737, b: 15061539359100798123}
+    selfvisible: true
+    components:
+      - {localId: 5}
+    layer: 0
+  - __class: Entity
+    name: !<str> WireframeGlasses_Mesh
+    guid: {a: 5168465418703704932, b: 11388203833692091045}
+    selfvisible: true
+    components:
+      - {localId: 6}
+      - __class: MeshRenderer
+        name: !<str> mesh0_renderer
+        guid: {a: 5009338740287503537, b: 4769726122423991706}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 27ed1b7c-e4a6-904f-f7aa-02ac761cc89c--27ed1b7c-e4a6-904f-f7aa-02ac761cc89c.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 30352aed-2962-0577-7a02-3b6a53f74783--WireframeGlasses_Mesh.mesh}
+        castShadow: false
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &2
+name: !<str> ""
+guid: {a: 5665089340787309852, b: 3260362328281670055}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 3}
+  - {localId: 4}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &3
+name: !<str> ""
+guid: {a: 5084338480761821867, b: 9909737108144117928}
+enabled: true
+localPosition: {x: 3.080574, y: 0, z: -5.076475}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> ""
+guid: {a: 5024031013985690992, b: 7641335337276690057}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+children:
+  - {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &5
+name: !<str> SkeletonAndRenderRoot
+guid: {a: 5752205857601740253, b: 3996250226537112200}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 4}
+children:
+  - {localId: 6}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &6
+name: !<str> WireframeGlasses_Mesh
+guid: {a: 5574836375491170754, b: 10306518982528696460}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic

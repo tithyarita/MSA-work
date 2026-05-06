@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "6661643f-39a5-f8c8-d53b-06a61aa660ec",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Liner_Tex",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "assetPackageID": "7501073487034040336",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7501073487034040336\\Pride Textures\\Liner_Tex.png"
+  }
+]

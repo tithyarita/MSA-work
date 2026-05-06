@@ -1,0 +1,61 @@
+[
+  {
+    "guid": {
+      "a": "331b35dc-d8ee-8338-a04e-daab1bb636dd",
+      "b": ""
+    },
+    "extraType": "ResItemFbxAsset",
+    "name": "antlers",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.2.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Model",
+    "importVertexColor": false,
+    "importBlendshape": true,
+    "importAnimation": true,
+    "importVertexAnimation": true,
+    "importNormalTangentBinormal": true,
+    "regenerateNormalTangentBinormal": false,
+    "importCamera": false,
+    "importLights": false,
+    "optimizeAnimation": false,
+    "convertMetersToCentimeters": false,
+    "castShadow": false,
+    "rigMatchArray": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "needAutoRigMatch": true,
+    "assetPackageID": "7441528212292861969",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7441528212292861969\\Antlers\\antlers\\antlers.fbx",
+    "materialsGUIDs": [
+      "de5aa06f-9137-9c80-9a73-fd41fa6211eb"
+    ],
+    "meshGUIDs": [
+      "03e64324-3800-9dd7-fe57-ef961fa31c24",
+      "8a20e7e8-3952-611a-ae97-e8f56f08d0ce"
+    ],
+    "animazGUIDs": [],
+    "animazExtras": []
+  }
+]

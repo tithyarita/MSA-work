@@ -1,0 +1,54 @@
+[
+  {
+    "guid": {
+      "a": "27ed1b7c-e4a6-904f-f7aa-02ac761cc89c",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "WireframeGlasses_Mat",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.6.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7403633604179263504",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7403633604179263504\\Resources\\Materials\\WireframeGlasses_Mat.omtl",
+    "skinObjGuid": "Guid(5075120114231437304, 1715174163771960478)",
+    "references": [
+      {
+        "propertyName": "_AlbedoTexture",
+        "guid": "87e28c5c-55ee-7a9d-6a7b-aab1cc9ae60f"
+      },
+      {
+        "propertyName": "_OpacityTexture",
+        "guid": "00000000-0000-0000-0000-000000000021"
+      },
+      {
+        "propertyName": "_NormalTexture",
+        "guid": "00000000-0000-0000-0000-00000000001f"
+      },
+      {
+        "propertyName": "_MRAOTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_EmissiveTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_RimHighlightTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_ThinFilmTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_RadianceTexture",
+        "guid": "00000000-0000-0000-0000-000000000805"
+      }
+    ],
+    "currAuslVersion": "2.0.5"
+  }
+]

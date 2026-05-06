@@ -1,0 +1,27 @@
+{
+	"id": "5ee7fd90-a10e-e1a8-3bb5-e5b52f63d821",
+	"name": "Camera Position WS",
+	"category": "Builtin Data",
+	"inputs": [],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The camera's position in world space",
+			"type": "Vector3f",
+			"displayType": "Vec3",
+			"nameKey": "mg_camera_position_ws_output_result",
+			"descriptionKey": "mg_camera_position_ws_output_result_description",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"description": "Returns the position of the camera in world space",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.0",
+	"nameKey": "mg_camera_position_ws_name",
+	"categoryKey": "mg_category_builtin_data",
+	"descriptionKey": "mg_camera_position_ws_description"
+}

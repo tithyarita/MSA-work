@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "f090e6dd-1452-3451-c028-2d579901808d",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "hair_MRAO",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "assetPackageID": "7403633315028140049",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7403633315028140049\\HairRoll\\Textures\\hair_MRAO.png"
+  }
+]

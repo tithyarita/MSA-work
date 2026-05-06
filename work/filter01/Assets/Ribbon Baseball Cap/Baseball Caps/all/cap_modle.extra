@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "02670eb8-5908-36ea-2fd3-1aec80bcf97b",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "cap_modle",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

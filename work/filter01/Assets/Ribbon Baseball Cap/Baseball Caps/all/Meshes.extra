@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "87984f72-eef6-15dd-1829-37999307b792",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Meshes",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

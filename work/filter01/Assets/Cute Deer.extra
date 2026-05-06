@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "40907612-89d1-949b-36ef-b1e6cae2d400",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Cute Deer",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "guid": {
+      "a": "e879bbca-ad68-39de-e24f-112769b74ba2",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "LargeEarrings_Mat",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.5.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7403633485207830529",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7403633485207830529\\Resources\\Materials\\LargeEarrings_Mat.omtl",
+    "skinObjGuid": "Guid(4901982269625713633, 11183388541589159836)",
+    "references": [
+      {
+        "propertyName": "_AlbedoTexture",
+        "guid": "08f643cd-4cef-a7e7-2b97-93a166788d23"
+      },
+      {
+        "propertyName": "_OpacityTexture",
+        "guid": "00000000-0000-0000-0000-000000000021"
+      },
+      {
+        "propertyName": "_NormalTexture",
+        "guid": "00000000-0000-0000-0000-00000000001f"
+      },
+      {
+        "propertyName": "_MRAOTexture",
+        "guid": "8200cd51-4aed-2f2c-0990-065542777300"
+      },
+      {
+        "propertyName": "_RadianceTexture",
+        "guid": "00000000-0000-0000-0000-000000000805"
+      },
+      {
+        "propertyName": "_EmissiveTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_ThinFilmTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_RimHighlightTexture",
+        "guid": "00000000-0000-0000-0000-00000000001e"
+      }
+    ],
+    "currAuslVersion": "2.0.5"
+  }
+]

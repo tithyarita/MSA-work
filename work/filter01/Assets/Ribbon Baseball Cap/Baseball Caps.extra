@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "7ab55b87-4362-f461-dc95-f2c223049139",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Baseball Caps",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

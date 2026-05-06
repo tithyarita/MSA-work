@@ -1,0 +1,17 @@
+[
+  {
+    "guid": {
+      "a": "ed25eac5-4202-841a-cd02-d1683fc22a0d",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderHLSL5 (1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "assetPackageID": "7410389735979352080",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7410389735979352080\\Generative Effects\\Cartooned Cutie.algo.folder\\shaderHLSL5"
+  }
+]

@@ -1,0 +1,46 @@
+{
+	"id": "aa680fdf-0b47-7ea1-4baf-d1d70fe75d68",
+	"name": "Cross",
+	"category": "Vector Operations",
+	"inputs": [
+		{
+			"name": "A",
+			"description": "The first input vector",
+			"nameKey": "mg_cross_input_a",
+			"descriptionKey": "mg_cross_input_a_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3",
+			"type": "Vector3f"
+		},
+		{
+			"name": "B",
+			"description": "The second input vector",
+			"nameKey": "mg_cross_input_b",
+			"descriptionKey": "mg_cross_input_b_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3",
+			"type": "Vector3f"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The cross product of A and B",
+			"type": "Vector3f",
+			"displayType": "Vec3",
+			"nameKey": "mg_cross_output_result",
+			"descriptionKey": "mg_cross_output_result_description",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"description": "Calculates the cross product of two vectors",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.0",
+	"nameKey": "mg_cross_name",
+	"categoryKey": "mg_category_vector_operations",
+	"descriptionKey": "mg_cross_description"
+}

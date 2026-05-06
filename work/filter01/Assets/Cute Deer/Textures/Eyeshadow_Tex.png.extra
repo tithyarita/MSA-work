@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "cb24351f-91f9-3bd5-6955-0fbb35a40e25",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Eyeshadow_Tex",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "assetPackageID": "7441528212292861969",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7441528212292861969\\Textures\\Eyeshadow_Tex.png"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "5e699939-561c-be30-7e5e-7c18684906a0",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Hair Roll",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

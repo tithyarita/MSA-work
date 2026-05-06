@@ -1,0 +1,59 @@
+[
+  {
+    "guid": {
+      "a": "5d93e6ff-f252-1887-c5a1-1243030ba133",
+      "b": ""
+    },
+    "extraType": "ResItemFbxAsset",
+    "name": "cap_06",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.2.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Model",
+    "importVertexColor": false,
+    "importBlendshape": true,
+    "importAnimation": true,
+    "importVertexAnimation": true,
+    "importNormalTangentBinormal": true,
+    "regenerateNormalTangentBinormal": true,
+    "importCamera": false,
+    "importLights": false,
+    "optimizeAnimation": false,
+    "convertMetersToCentimeters": false,
+    "castShadow": false,
+    "rigMatchArray": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "needAutoRigMatch": true,
+    "assetPackageID": "7414397535080415248",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7414397535080415248\\Baseball Caps\\all\\cap_modle\\cap_06.fbx",
+    "materialsGUIDs": [],
+    "meshGUIDs": [
+      "6749a8d0-cb9a-a187-98a9-0e97b7082a17",
+      "606a53ae-7754-bd6a-bb1a-db8dbf9511f4"
+    ],
+    "animazGUIDs": [],
+    "animazExtras": []
+  }
+]

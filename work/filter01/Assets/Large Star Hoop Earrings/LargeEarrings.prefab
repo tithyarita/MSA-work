@@ -1,0 +1,683 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 5467517407174647245, b: 16571368921369207988}
+entities:
+  - __class: Entity
+    name: !<str> LargeEarrings
+    guid: {a: 5581572134503796733, b: 10237723199324549256}
+    selfvisible: true
+    components:
+      - {localId: 2}
+    layer: 0
+  - __class: Entity
+    name: !<str> Head Tracker
+    guid: {a: 4838056702871967879, b: 9311805865710533300}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: FaceCapture
+        name: !<str> ""
+        guid: {a: 5430903145056865169, b: 16569098362725769641}
+        enabled: true
+        faceid: 0
+        captureType:
+          __class: CaptureType
+          value: HUMAN
+        captureVersion:
+          __class: CaptureVersion
+          value: SOLVEPNP
+        alignoffset: {x: 0, y: 0}
+        alignz: 5
+        isGlobal: true
+        useSceneCameraFov: false
+        isPictureMode: false
+        isFaceCaptureEnable: true
+        calirateVersion:
+          __class: CalibrationType
+          value: V5
+        nearPlane: 0.1000000014901161
+        farPlane: 10000
+        useSceneCameraNearFar: false
+        behaviorWhenTrackerDisappear:
+          __class: BehaviorWhenTrackerDisappear
+          value: ALIGN_VISIBILITY_WITH_TRACKER
+        entityRotateType:
+          __class: EntityRotateType
+          value: ROTATE_AROUND_XYZ_AXIS
+    layer: 0
+  - __class: Entity
+    name: !<str> Head
+    guid: {a: 4667666177399274390, b: 4658129685497478284}
+    selfvisible: true
+    components:
+      - {localId: 4}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5255184911362042731, b: 7607267721084472460}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000071--00000000-0000-0000-0000-000000000071.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-000000000005}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Model
+    guid: {a: 5036923364278426996, b: 4311613122893872553}
+    selfvisible: true
+    components:
+      - {localId: 5}
+    layer: 0
+  - __class: Entity
+    name: !<str> SkeletonAndRenderRoot
+    guid: {a: 5535182988844313015, b: 2977640099746044860}
+    selfvisible: true
+    components:
+      - {localId: 6}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Root_jnt
+    guid: {a: 5052605637725523181, b: 15886875870900966572}
+    selfvisible: true
+    components:
+      - {localId: 7}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt001_jnt
+    guid: {a: 4658545128938690661, b: 615303437634924695}
+    selfvisible: true
+    components:
+      - {localId: 8}
+      - __class: DynamicComponent
+        name: !<str> DynamicChain
+        guid: {a: 5360758129140444409, b: 404220867314870401}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5027230341869427808, b: 5572978928483850880}
+          properties:
+            __class: Map
+            damping: 0.7
+            elasticity: 0.25
+            force: {x: 0, y: -35, z: 0}
+            inertia: 1
+            isLocalForce: false
+            isRelative: false
+            physicsAnimation: false
+            physicsAnimationRate: 0
+            presets: 0
+            stiffness: 0.5
+        enabled: true
+        className: !<str> DynamicChain
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt002_jnt
+    guid: {a: 5478795043683970805, b: 2461768651290144684}
+    selfvisible: true
+    components:
+      - {localId: 9}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt003_jnt
+    guid: {a: 4858182953341377818, b: 5740022307434203824}
+    selfvisible: true
+    components:
+      - {localId: 10}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt004_jnt
+    guid: {a: 5397589170022171893, b: 12069337563599421879}
+    selfvisible: true
+    components:
+      - {localId: 11}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt005_jnt
+    guid: {a: 5318398756355107566, b: 13329424804492986008}
+    selfvisible: true
+    components:
+      - {localId: 12}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt006_jnt
+    guid: {a: 5137746440155309529, b: 2061852089017153451}
+    selfvisible: true
+    components:
+      - {localId: 13}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt007_jnt
+    guid: {a: 5614330426156250207, b: 5248265161034461592}
+    selfvisible: true
+    components:
+      - {localId: 14}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_RtStar01_jnt
+    guid: {a: 4987008141924239421, b: 12337128475893409967}
+    selfvisible: true
+    components:
+      - {localId: 15}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_RtStar02_jnt
+    guid: {a: 4904920162619821248, b: 2307958129366929032}
+    selfvisible: true
+    components:
+      - {localId: 16}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_RtStar03_jnt
+    guid: {a: 4713553124959979202, b: 4230697320644519855}
+    selfvisible: true
+    components:
+      - {localId: 17}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Rt004_jnt 1
+    guid: {a: 5338639278987520121, b: 17426819108209398656}
+    selfvisible: true
+    components:
+      - {localId: 18}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf001_jnt
+    guid: {a: 5189499316353754101, b: 15896493732118067876}
+    selfvisible: true
+    components:
+      - {localId: 19}
+      - __class: DynamicComponent
+        name: !<str> DynamicChain
+        guid: {a: 5599053584535363890, b: 1430920410266162068}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4688495901681282973, b: 4082746403230937781}
+          properties:
+            __class: Map
+            damping: 0.7
+            elasticity: 0.25
+            force: {x: 0, y: -35, z: 0}
+            inertia: 1
+            isLocalForce: false
+            isRelative: false
+            physicsAnimation: false
+            physicsAnimationRate: 0
+            presets: 0
+            stiffness: 0.5
+        enabled: true
+        className: !<str> DynamicChain
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf002_jnt
+    guid: {a: 4852810102619142989, b: 1664323354851222719}
+    selfvisible: true
+    components:
+      - {localId: 20}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf003_jnt
+    guid: {a: 5372948589494097957, b: 13857326310956074910}
+    selfvisible: true
+    components:
+      - {localId: 21}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf004_jnt
+    guid: {a: 5455721132481338713, b: 2959344166016438685}
+    selfvisible: true
+    components:
+      - {localId: 22}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf005_jnt
+    guid: {a: 5547124005611243294, b: 9285856412169665198}
+    selfvisible: true
+    components:
+      - {localId: 23}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf006_jnt
+    guid: {a: 5547060627960859506, b: 1797434484898143109}
+    selfvisible: true
+    components:
+      - {localId: 24}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf007_jnt
+    guid: {a: 5550743010541011836, b: 15811841154996804518}
+    selfvisible: true
+    components:
+      - {localId: 25}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_LfStar01_jnt
+    guid: {a: 5689845479241746222, b: 3121004493850558383}
+    selfvisible: true
+    components:
+      - {localId: 26}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_LfStar02_jnt
+    guid: {a: 5413607302344418356, b: 8514842067574980003}
+    selfvisible: true
+    components:
+      - {localId: 27}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_LfStar03_jnt
+    guid: {a: 4795617105075947284, b: 9467610462014974624}
+    selfvisible: true
+    components:
+      - {localId: 28}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Lf004_jnt 1
+    guid: {a: 5185317203197244704, b: 10664132879745137554}
+    selfvisible: true
+    components:
+      - {localId: 29}
+    layer: 0
+  - __class: Entity
+    name: !<str> LargeEarrings_Mesh
+    guid: {a: 5699769257045474011, b: 8346546117053944735}
+    selfvisible: true
+    components:
+      - {localId: 30}
+      - __class: SkinMeshRenderer
+        name: !<str> mesh0_renderer
+        guid: {a: 5757190594777671965, b: 5646137654202608009}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: e879bbca-ad68-39de-e24f-112769b74ba2--e879bbca-ad68-39de-e24f-112769b74ba2-skin.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 5f326e24-21e9-222c-3ecf-7b0466d68e63--LargeEarrings_Mesh.mesh}
+        gpuTextureSkinning: false
+        useCoarseMesh: false
+        castShadow: false
+        useUboBone: true
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &2
+name: !<str> ""
+guid: {a: 5441220314879500448, b: 17307776446854264972}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 3}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &3
+name: !<str> ""
+guid: {a: 5128835856129146207, b: 15293791839977432718}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+children:
+  - {localId: 4}
+  - {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> ""
+guid: {a: 5444374316406547018, b: 5464869835019192972}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 3}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &5
+name: !<str> ""
+guid: {a: 5165825435559396473, b: 15114227732577933460}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 3}
+children:
+  - {localId: 6}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &6
+name: !<str> SkeletonAndRenderRoot
+guid: {a: 4627177105862362183, b: 16735660358026967203}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 5}
+children:
+  - {localId: 7}
+  - {localId: 30}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &7
+name: !<str> LargeEarrings_Root_jnt
+guid: {a: 4762402606549604473, b: 10320866129995299723}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 6}
+children:
+  - {localId: 8}
+  - {localId: 19}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &8
+name: !<str> LargeEarrings_Rt001_jnt
+guid: {a: 5742807134173657258, b: 8800581640312435853}
+enabled: true
+localPosition: {x: -7.4, y: -2.3, z: -4.75}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+children:
+  - {localId: 9}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &9
+name: !<str> LargeEarrings_Rt002_jnt
+guid: {a: 4871282435693983635, b: 10812075205599150227}
+enabled: true
+localPosition: {x: -1e-15, y: -0.4113611, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 8}
+children:
+  - {localId: 10}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &10
+name: !<str> LargeEarrings_Rt003_jnt
+guid: {a: 5040073697568856238, b: 2605171070606394780}
+enabled: true
+localPosition: {x: 0, y: -0.1882942, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 9}
+children:
+  - {localId: 11}
+  - {localId: 15}
+  - {localId: 17}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &11
+name: !<str> LargeEarrings_Rt004_jnt
+guid: {a: 4955803677634767718, b: 8014804016636265608}
+enabled: true
+localPosition: {x: 1.776357e-15, y: -0.57018, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 10}
+children:
+  - {localId: 12}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &12
+name: !<str> LargeEarrings_Rt005_jnt
+guid: {a: 4690799812798887202, b: 7572021911515189412}
+enabled: true
+localPosition: {x: 0, y: -0.57018, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 11}
+children:
+  - {localId: 13}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &13
+name: !<str> LargeEarrings_Rt006_jnt
+guid: {a: 5143485693632154936, b: 16249155453839778701}
+enabled: true
+localPosition: {x: -1.776357e-15, y: -0.57018, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 12}
+children:
+  - {localId: 14}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &14
+name: !<str> LargeEarrings_Rt007_jnt
+guid: {a: 4668346393329789897, b: 1564425109992275110}
+enabled: true
+localPosition: {x: 0, y: -0.5698667, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 13}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &15
+name: !<str> LargeEarrings_RtStar01_jnt
+guid: {a: 4826363275961327449, b: 5219109952800568198}
+enabled: true
+localPosition: {x: -1.231405, y: -4.505264, z: 2.044162}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 10}
+children:
+  - {localId: 16}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &16
+name: !<str> LargeEarrings_RtStar02_jnt
+guid: {a: 5743024222318867139, b: 1340687798450160038}
+enabled: true
+localPosition: {x: -8.881784e-15, y: -0.2056098, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 15}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &17
+name: !<str> LargeEarrings_RtStar03_jnt
+guid: {a: 4929649447888030588, b: 16903354320036636860}
+enabled: true
+localPosition: {x: 1.121712, y: -5.043601, z: -1.916868}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 10}
+children:
+  - {localId: 18}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &18
+name: !<str> LargeEarrings_Rt004_jnt 1
+guid: {a: 4871263097107006964, b: 17589279190260170918}
+enabled: true
+localPosition: {x: -9.769963e-15, y: -0.2056103, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &19
+name: !<str> LargeEarrings_Lf001_jnt
+guid: {a: 5414675760434969279, b: 2257890006683772071}
+enabled: true
+localPosition: {x: 7.4, y: -2.3, z: -4.75}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+children:
+  - {localId: 20}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &20
+name: !<str> LargeEarrings_Lf002_jnt
+guid: {a: 4965664471526168143, b: 9901156310943872151}
+enabled: true
+localPosition: {x: 0, y: -0.41136, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 19}
+children:
+  - {localId: 21}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &21
+name: !<str> LargeEarrings_Lf003_jnt
+guid: {a: 5066798878584463126, b: 11266708213974749864}
+enabled: true
+localPosition: {x: 0, y: -0.1883, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 20}
+children:
+  - {localId: 22}
+  - {localId: 26}
+  - {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &22
+name: !<str> LargeEarrings_Lf004_jnt
+guid: {a: 5275922459085864997, b: 36724033650501022}
+enabled: true
+localPosition: {x: 0, y: -0.57018, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 21}
+children:
+  - {localId: 23}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &23
+name: !<str> LargeEarrings_Lf005_jnt
+guid: {a: 4906249974578691110, b: 15446904237974079388}
+enabled: true
+localPosition: {x: 0, y: -0.57018, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 22}
+children:
+  - {localId: 24}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &24
+name: !<str> LargeEarrings_Lf006_jnt
+guid: {a: 5089651567089794549, b: 15392649928389130913}
+enabled: true
+localPosition: {x: 0, y: -0.57018, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 23}
+children:
+  - {localId: 25}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &25
+name: !<str> LargeEarrings_Lf007_jnt
+guid: {a: 4750858168287476791, b: 17206685598836656515}
+enabled: true
+localPosition: {x: 0, y: -0.56986, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 24}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &26
+name: !<str> LargeEarrings_LfStar01_jnt
+guid: {a: 5157504428667391899, b: 8387238430865904029}
+enabled: true
+localPosition: {x: 1.23141, y: -4.50526, z: 2.04416}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 21}
+children:
+  - {localId: 27}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &27
+name: !<str> LargeEarrings_LfStar02_jnt
+guid: {a: 5236222430281269300, b: 9514672556706695863}
+enabled: true
+localPosition: {x: 0, y: -0.20561, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 26}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &28
+name: !<str> LargeEarrings_LfStar03_jnt
+guid: {a: 5145175548317834754, b: 4524636502478773135}
+enabled: true
+localPosition: {x: -1.12171, y: -5.0436, z: -1.91687}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 21}
+children:
+  - {localId: 29}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &29
+name: !<str> LargeEarrings_Lf004_jnt 1
+guid: {a: 5348886849707270558, b: 8257247719358458286}
+enabled: true
+localPosition: {x: 0, y: -0.20561, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &30
+name: !<str> LargeEarrings_Mesh
+guid: {a: 5058570348641272652, b: 1502553253834704061}
+enabled: true
+localPosition: {x: 0, y: -6.180194, z: -6.377029}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 6}
+mobility:
+  __class: Mobility
+  value: Dynamic

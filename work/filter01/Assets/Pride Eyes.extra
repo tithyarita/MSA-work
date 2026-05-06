@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "06c14f3b-0c17-efae-175b-034917177780",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Pride Eyes",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

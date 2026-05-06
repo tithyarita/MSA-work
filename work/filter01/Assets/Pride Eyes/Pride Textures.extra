@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "a3f146cb-81b5-6d32-a929-f487b21bc975",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Pride Textures",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

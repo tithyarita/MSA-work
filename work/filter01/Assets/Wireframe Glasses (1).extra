@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "12c345a3-db01-fae1-c36f-5465bf124d67",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Wireframe Glasses (1)",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

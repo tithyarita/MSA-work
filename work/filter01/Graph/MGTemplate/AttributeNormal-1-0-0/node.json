@@ -1,0 +1,67 @@
+{
+	"id": "5dd80912-fca2-4890-dcd3-31463105c0e2",
+	"name": "Attribute Normal",
+	"category": "Builtin Data",
+	"inputs": [],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The normal vector of the surface",
+			"type": "Vector3f",
+			"displayType": "Vec3",
+			"nameKey": "mg_attribute_normal_output_result",
+			"descriptionKey": "mg_attribute_normal_output_result_description",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"description": "Returns the normal vector of the surface. It's in world space by default.",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.0",
+	"nameKey": "mg_attribute_normal_name",
+	"categoryKey": "mg_category_builtin_data",
+	"descriptionKey": "mg_attribute_normal_description",
+	"nodeSettingConfig": {
+		"sections": [
+			{
+				"section": "General",
+				"sectionKey": "mgparam_section_general",
+				"properties": [
+					{
+						"property": "Space",
+						"propertyType": "StringList",
+						"propertyKey": "mg_attribute_normal_setting_general_space",
+						"defaultValue": "World",
+						"propertyAttribute": {
+							"option": [
+								{
+									"key": "mg_attribute_normal_setting_general_space_stringlist_local",
+									"value": "Local"
+								},
+								{
+									"key": "mg_attribute_normal_setting_general_space_stringlist_tangent",
+									"value": "Tangent"
+								},
+								{
+									"key": "mg_attribute_normal_setting_general_space_stringlist_world",
+									"value": "World"
+								},
+								{
+									"key": "mg_attribute_normal_setting_general_space_stringlist_view",
+									"value": "View"
+								},
+								{
+									"key": "mg_attribute_normal_setting_general_space_stringlist_clip",
+									"value": "Clip"
+								}
+							]
+						}
+					}
+				]
+			}
+		]
+	}
+}

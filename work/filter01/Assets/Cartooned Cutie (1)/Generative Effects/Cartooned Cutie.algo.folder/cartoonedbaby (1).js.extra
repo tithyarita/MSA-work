@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "baa565a2-744b-8963-f201-fda381707c30",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "cartoonedbaby (1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "assetPackageID": "7410389735979352080",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7410389735979352080\\Generative Effects\\Cartooned Cutie.algo.folder\\cartoonedbaby.js",
+    "scriptAnnotation": [],
+    "needCompile": false,
+    "isUserScript": false
+  }
+]

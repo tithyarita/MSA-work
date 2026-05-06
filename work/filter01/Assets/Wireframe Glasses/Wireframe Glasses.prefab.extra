@@ -1,0 +1,319 @@
+[
+  {
+    "guid": {
+      "a": "35cbdba2-7eda-aaff-fe68-663b8341268f",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "Wireframe Glasses",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "1.0.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "relatedResourceGuids": [
+      "09d62951-c173-59a7-6e2f-551c7d74bf78",
+      "7f4655ca-320c-eb13-24bf-9a33c883edd9",
+      "763d073a-7c9b-f965-a363-0268efbaccb9"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "b31eb489-d55b-3d8b-d68a-0e9a0cf25d6b",
+          "b": ""
+        },
+        "objGuid": "Guid(4637444325134314030, 16679006526189497757)",
+        "extraType": "Entity",
+        "name": "Wireframe Glasses",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "0b2fb59d-f5fe-2252-1421-2930eba599fe",
+          "b": ""
+        },
+        "objGuid": "Guid(4714673900060199910, 13283103951753787282)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "1f381b49-32d7-3a7b-6870-c8b7062840ef",
+          "b": ""
+        },
+        "objGuid": "Guid(5617581101098776774, 9652498203527028658)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "fb7247e8-fb5e-3925-0631-7b8ba1f9becf",
+          "b": ""
+        },
+        "objGuid": "Guid(5564253993804172363, 12880791878906738836)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "b60b3324-3418-938e-4d60-bc1c24b86468",
+          "b": ""
+        },
+        "objGuid": "Guid(5193190137607128753, 12445110000067223480)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "bc732726-246f-688d-4fe0-9107f5fbb5b5",
+          "b": ""
+        },
+        "objGuid": "Guid(5508140258673190000, 6910232641191071144)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "6ccec201-0fdb-d211-e1b4-4e899d5ca7fe",
+          "b": ""
+        },
+        "objGuid": "Guid(5622629694380565170, 121162824534350486)",
+        "extraType": "FaceCapture",
+        "name": "Face Binding",
+        "rttiType": "FaceCapture",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "anchor": "Face Center"
+      },
+      {
+        "guid": {
+          "a": "6d757748-1362-b5ce-7aaf-0dd988124f3c",
+          "b": ""
+        },
+        "objGuid": "Guid(5544018823458654221, 3257736784728539809)",
+        "extraType": "Entity",
+        "name": "Head",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "9f4dddd9-6f8b-4993-7551-2054f3be8fda",
+          "b": ""
+        },
+        "objGuid": "Guid(5734238089491939494, 18110853471727689379)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": true,
+        "shadowMode": 0
+      },
+      {
+        "guid": {
+          "a": "52d24be4-2287-c317-a72b-8baf27c4a063",
+          "b": ""
+        },
+        "objGuid": "Guid(5178351490784440327, 6902954922902211484)",
+        "extraType": "Entity",
+        "name": "Wireframe Glasses Model",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "1c0e2080-4ec7-beb8-3ab5-e0816d0040d5",
+          "b": ""
+        },
+        "objGuid": "Guid(4844569433525109487, 12773489659698968225)",
+        "extraType": "Entity",
+        "name": "SkeletonAndRenderRoot",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "fbx_root",
+        "isAnimatorBound": false,
+        "modelGUID": "763d073a-7c9b-f965-a363-0268efbaccb9",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "4ea31930-deea-034a-8de7-a2d2190ba9a6",
+          "b": ""
+        },
+        "objGuid": "Guid(5571680603960776015, 11744881344652171923)",
+        "extraType": "Entity",
+        "name": "WireframeGlasses_Mesh",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "63f5f7a8-33d1-25ba-f715-8b75fe42627a",
+          "b": ""
+        },
+        "objGuid": "Guid(5672670659501216143, 7215252848538184351)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false,
+        "shadowMode": 0
+      }
+    ],
+    "effectNodeType": 5,
+    "dependencyData": [
+      {
+        "camData": {
+          "layerVisibleMask": "numbits:64; numblock:2; hexadecimal:0x0 1 ",
+          "far": 1000,
+          "near": 0.10000000149011612,
+          "clearColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "clearType": 2,
+          "fov": 60,
+          "alwaysClear": true,
+          "type": 0,
+          "renderOrder": 0,
+          "orthoHeight": 1,
+          "viewport": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "transformData": {
+          "localScale": [
+            1,
+            1,
+            1
+          ],
+          "localRotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "localPosition": [
+            0,
+            0,
+            40
+          ]
+        }
+      }
+    ]
+  }
+]

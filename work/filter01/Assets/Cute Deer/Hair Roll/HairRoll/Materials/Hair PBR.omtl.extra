@@ -1,0 +1,54 @@
+[
+  {
+    "guid": {
+      "a": "34845b10-92d2-7910-5040-4d4181baeb69",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "Hair PBR",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.5.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7403633315028140049",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7403633315028140049\\HairRoll\\Materials\\Hair PBR.omtl",
+    "skinObjGuid": "Guid(4926481573789063112, 17620359411203829899)",
+    "references": [
+      {
+        "propertyName": "_AlbedoTexture",
+        "guid": "8873e694-42e2-2b1e-e45f-0e76487d52cb"
+      },
+      {
+        "propertyName": "_OpacityTexture",
+        "guid": "00000000-0000-0000-0000-000000000021"
+      },
+      {
+        "propertyName": "_NormalTexture",
+        "guid": "08bf09e4-4ba1-e0e5-9e09-749ff2f71fa1"
+      },
+      {
+        "propertyName": "_MRAOTexture",
+        "guid": "f090e6dd-1452-3451-c028-2d579901808d"
+      },
+      {
+        "propertyName": "_RadianceTexture",
+        "guid": "00000000-0000-0000-0000-000000000805"
+      },
+      {
+        "propertyName": "_EmissiveTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_RimHighlightTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      },
+      {
+        "propertyName": "_ThinFilmTexture",
+        "guid": "00000000-0000-0000-0000-00000000001c"
+      }
+    ],
+    "currAuslVersion": "1.0.0"
+  }
+]

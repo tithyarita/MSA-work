@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "5ac10dc8-60e1-154d-02d4-d6cce902c9ac",
+      "b": ""
+    },
+    "extraType": "JSAssetHead3D",
+    "name": "3D Face Binding Mesh",
+    "expandInPanel": false,
+    "fillEyes": true,
+    "fillMouth": true,
+    "faceIndex": 0,
+    "reCalculateNormal": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Mesh",
+    "assetPackageID": "7441528212292861969",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7441528212292861969\\Meshes\\3D Face Binding Mesh.faceJSA"
+  }
+]

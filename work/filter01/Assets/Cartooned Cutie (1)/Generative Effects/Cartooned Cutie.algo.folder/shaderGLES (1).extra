@@ -1,0 +1,17 @@
+[
+  {
+    "guid": {
+      "a": "0dafe7fe-faf3-1f44-dcdf-c799f8c5618b",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderGLES (1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "assetPackageID": "7410389735979352080",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7410389735979352080\\Generative Effects\\Cartooned Cutie.algo.folder\\shaderGLES"
+  }
+]

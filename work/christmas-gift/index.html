@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>3 Chances Remaining</h1>
+    <p>Pick the box you like</p>
+    <div class="gift">
+        <img src="img/gift.png" alt="">
+        <img src="img/gift.png" alt="">
+        <img src="img/gift.png" alt="">
+        <img src="img/gift.png" alt="">
+        <img src="img/gift.png" alt="">
+        <img src="img/gift.png" alt="">
+    </div>
+    <button class="btn1">Reset</button>
+
+    <!-- Overlay + Gift Result Popup -->
+    <div class="overlay"></div>
+    <div class="popup">
+        <h2>You got:</h2>
+        <img id="popup-img" src="" alt="">
+        <br>
+        <button id="claim-btn">Claim</button>
+    </div>
+
+    <!-- User Info Popup -->
+    <div class="overlay" id="info-overlay"></div>
+    <div class="popup" id="info-popup">
+        <h2>How To Play</h2>
+        <p>Submit the form below <br> Tap open the mystery box & <br>Stand a chance to WIN BIG!</p>
+        <input type="text" id="name" placeholder="Name" autocomplete="off" required><br>
+        <input type="email" id="email" placeholder="Email" autocomplete="off" required><br>
+        <input type="tel" id="phone" placeholder="Phone" autocomplete="off" required><br>
+        <button id="info-submit">Start Game</button>
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

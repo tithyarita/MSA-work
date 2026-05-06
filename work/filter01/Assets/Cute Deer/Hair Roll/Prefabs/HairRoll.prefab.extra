@@ -1,0 +1,405 @@
+[
+  {
+    "guid": {
+      "a": "7cf3bcaf-c22a-b89d-9d42-aaf5fb6e3816",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "HairRoll",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "1.0.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "relatedResourceGuids": [
+      "dd84d9b0-5be1-91f3-6251-f84f276495f8",
+      "0b69eec5-08f8-f2fb-10c4-8559cf8c986e",
+      "c1cf9fd9-ae81-da53-ab0a-dd69a752f624",
+      "34845b10-92d2-7910-5040-4d4181baeb69",
+      "08bf09e4-4ba1-e0e5-9e09-749ff2f71fa1",
+      "f090e6dd-1452-3451-c028-2d579901808d",
+      "8873e694-42e2-2b1e-e45f-0e76487d52cb"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "c6f05499-aaa6-79b0-bcd8-36731743831c",
+          "b": ""
+        },
+        "objGuid": "Guid(5497290053619720392, 9674043998103821207)",
+        "extraType": "Entity",
+        "name": "HairRoll",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_utility"
+      },
+      {
+        "guid": {
+          "a": "29ed6e89-75af-b9ef-00af-5e5c042891af",
+          "b": ""
+        },
+        "objGuid": "Guid(4828735950506844590, 10334603117306276530)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "94e30e84-62de-b4c8-8be4-f75bd5142616",
+          "b": ""
+        },
+        "objGuid": "Guid(5206393747932288725, 13840835928008588682)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "3b1826f5-1840-5fa2-9c7b-419c9c8d06e7",
+          "b": ""
+        },
+        "objGuid": "Guid(5078314912626385731, 9686375590393474951)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "7554b2d2-17e0-0338-3348-ec6c630978f9",
+          "b": ""
+        },
+        "objGuid": "Guid(5453506980642593796, 7201094069567571857)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "4694f0a8-9d03-6f74-ee06-1426c021328b",
+          "b": ""
+        },
+        "objGuid": "Guid(5427853027897975260, 15949551561019986863)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "00f2b527-6a84-981b-6216-966974ac974a",
+          "b": ""
+        },
+        "objGuid": "Guid(4618080585578600477, 5087590813271267204)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "add7191e-0fc4-9074-83a5-7bfb604d7674",
+          "b": ""
+        },
+        "objGuid": "Guid(4903071729092098031, 12170283437341627015)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "50c169fb-5f01-277a-99c8-64e7cd692af1",
+          "b": ""
+        },
+        "objGuid": "Guid(4735956852130899577, 2426843332375836058)",
+        "extraType": "FaceCapture",
+        "name": "Face Binding",
+        "rttiType": "FaceCapture",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "anchor": "Face Center"
+      },
+      {
+        "guid": {
+          "a": "61957115-46b7-3f65-10cc-a2c92cbf42ee",
+          "b": ""
+        },
+        "objGuid": "Guid(4956290032857947413, 213811661526427304)",
+        "extraType": "Entity",
+        "name": "Head",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_utility"
+      },
+      {
+        "guid": {
+          "a": "3b157dfb-e8bb-3de9-8ef8-1bea18f8cf38",
+          "b": ""
+        },
+        "objGuid": "Guid(4897530610559845534, 7369031823149337234)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": true
+      },
+      {
+        "guid": {
+          "a": "952eb0dc-6a4a-e5fa-8656-e02dfea46174",
+          "b": ""
+        },
+        "objGuid": "Guid(4664795237955058724, 7086723217428095395)",
+        "extraType": "Entity",
+        "name": "hairRoll ",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "415e58d6-37b4-fd9d-620c-115891d8994f",
+          "b": ""
+        },
+        "objGuid": "Guid(5105460800643879703, 16879083581845782411)",
+        "extraType": "Entity",
+        "name": "SkeletonAndRenderRoot",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "fbx_root",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "553ae434-65ff-e3da-4d5e-0396c44371eb",
+          "b": ""
+        },
+        "objGuid": "Guid(5535990332311923953, 7947069119525383086)",
+        "extraType": "Entity",
+        "name": "rollOurside_mesh",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "bcf88a58-e581-ce23-ed3d-6e36751c3936",
+          "b": ""
+        },
+        "objGuid": "Guid(4782160015917415364, 2678293427671348367)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false
+      },
+      {
+        "guid": {
+          "a": "f945bd67-a9d1-e966-a814-a296519246e5",
+          "b": ""
+        },
+        "objGuid": "Guid(4882678116527477961, 16809250040025827479)",
+        "extraType": "Entity",
+        "name": "rollIndise_mesh",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "e9918d41-ad2e-b124-80de-085e50fe9449",
+          "b": ""
+        },
+        "objGuid": "Guid(5540961936882216019, 11853773081652292255)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false
+      },
+      {
+        "guid": {
+          "a": "71af1c2a-f27f-1eac-0021-2aa43e668460",
+          "b": ""
+        },
+        "objGuid": "Guid(5607715093946411828, 14488136626029914517)",
+        "extraType": "Entity",
+        "name": "hair_mesh",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "6b27ce5a-022f-b09f-caa1-545e740033a8",
+          "b": ""
+        },
+        "objGuid": "Guid(5601374092694115253, 2030973107645075120)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "visualization": false
+      }
+    ],
+    "effectNodeType": 5,
+    "dependencyData": [
+      {
+        "camData": {
+          "layerVisibleMask": "numbits:64; numblock:2; hexadecimal:0x0 1 ",
+          "zFar": 1000,
+          "zNear": 0.10000000149011612,
+          "clearColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "clearType": 2,
+          "fovy": 60,
+          "alwaysClear": true,
+          "type": 0,
+          "renderOrder": 0,
+          "orthoScale": 1,
+          "viewport": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "transformData": {
+          "localScale": [
+            1,
+            1,
+            1
+          ],
+          "localOrientation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "localPosition": [
+            0,
+            0,
+            40
+          ]
+        }
+      }
+    ]
+  }
+]

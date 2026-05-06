@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "56a406a5-4832-0a2d-5382-9a7dad144a48",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "Occluder",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.6.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7414397535080415248",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7414397535080415248\\Baseball Caps\\all\\Materials\\Occluder.omtl",
+    "skinObjGuid": "Guid(4756620389752610100, 3460799542638097333)",
+    "references": [],
+    "currAuslVersion": "1.0.0"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "guid": {
+      "a": "7e6159a0-6de1-6a6f-b46c-238899469b84",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "Cartooned Cutie(1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "AlgorithmAsset",
+    "assetPackageID": "7410389735979352080",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7410389735979352080\\Generative Effects\\Cartooned Cutie(1).algo"
+  }
+]

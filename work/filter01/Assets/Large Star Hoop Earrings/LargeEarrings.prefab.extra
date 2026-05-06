@@ -1,0 +1,1254 @@
+[
+  {
+    "guid": {
+      "a": "da4e1a3e-1a8f-6bbe-147a-2ce6aa388b0a",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "LargeEarrings",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "1.0.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "relatedResourceGuids": [
+      "e879bbca-ad68-39de-e24f-112769b74ba2",
+      "8200cd51-4aed-2f2c-0990-065542777300",
+      "08f643cd-4cef-a7e7-2b97-93a166788d23",
+      "5f326e24-21e9-222c-3ecf-7b0466d68e63"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "d5cd4178-0a8d-3647-8367-6d6b81e6500e",
+          "b": ""
+        },
+        "objGuid": "Guid(5581572134503796733, 10237723199324549256)",
+        "extraType": "Entity",
+        "name": "LargeEarrings",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": false,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_utility"
+      },
+      {
+        "guid": {
+          "a": "a831e7dd-a88e-9c2f-1382-c4d11f71d293",
+          "b": ""
+        },
+        "objGuid": "Guid(5441220314879500448, 17307776446854264972)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "4cb8cc09-f38b-bc26-c5d2-64c788613582",
+          "b": ""
+        },
+        "objGuid": "Guid(5128835856129146207, 15293791839977432718)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "44b8950a-8efe-559e-9944-4cdf9461589d",
+          "b": ""
+        },
+        "objGuid": "Guid(5444374316406547018, 5464869835019192972)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "e489157b-51a6-9e6b-effc-c37431fab1d2",
+          "b": ""
+        },
+        "objGuid": "Guid(5165825435559396473, 15114227732577933460)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "9584bf63-89e4-5bd8-90a7-aa6de4ced7b5",
+          "b": ""
+        },
+        "objGuid": "Guid(4627177105862362183, 16735660358026967203)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "c038f25d-b0fc-4610-b12a-99c2e405aff2",
+          "b": ""
+        },
+        "objGuid": "Guid(4762402606549604473, 10320866129995299723)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "af98a0c3-16f0-4918-2046-527a66df1b53",
+          "b": ""
+        },
+        "objGuid": "Guid(5742807134173657258, 8800581640312435853)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "e7dfbb0f-c58d-7ede-3656-32f97507933d",
+          "b": ""
+        },
+        "objGuid": "Guid(4871282435693983635, 10812075205599150227)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "8107d655-16c9-8891-5497-bc32badf181c",
+          "b": ""
+        },
+        "objGuid": "Guid(5040073697568856238, 2605171070606394780)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "e390d8af-ca9a-d9e2-4c07-a2c66d883d2b",
+          "b": ""
+        },
+        "objGuid": "Guid(4955803677634767718, 8014804016636265608)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "58ceb26f-22ee-dd2c-fa10-878b972876d7",
+          "b": ""
+        },
+        "objGuid": "Guid(4690799812798887202, 7572021911515189412)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "84e224cc-aec5-5635-478d-ecb2e95aac10",
+          "b": ""
+        },
+        "objGuid": "Guid(5143485693632154936, 16249155453839778701)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "12cef0a7-2018-0973-65a9-bdb939e526cb",
+          "b": ""
+        },
+        "objGuid": "Guid(4668346393329789897, 1564425109992275110)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "4f329280-faf8-eaa5-ab75-af59e5aad38b",
+          "b": ""
+        },
+        "objGuid": "Guid(4826363275961327449, 5219109952800568198)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "6d0a9a7b-e0e9-2b27-7b8a-6b204ca0c96c",
+          "b": ""
+        },
+        "objGuid": "Guid(5743024222318867139, 1340687798450160038)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "a96f8c0a-0889-1682-3d73-c56b5c74dbd6",
+          "b": ""
+        },
+        "objGuid": "Guid(4929649447888030588, 16903354320036636860)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "d331c6db-79f5-d44b-1d15-a0e25cf8f86e",
+          "b": ""
+        },
+        "objGuid": "Guid(4871263097107006964, 17589279190260170918)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "0cf42a19-9cc1-5c33-ba52-d3c675a365f0",
+          "b": ""
+        },
+        "objGuid": "Guid(5414675760434969279, 2257890006683772071)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "e6bb7fae-3900-1249-35b9-4d2b040c851e",
+          "b": ""
+        },
+        "objGuid": "Guid(4965664471526168143, 9901156310943872151)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "894402c4-49c2-a05d-11f3-5ace76552d76",
+          "b": ""
+        },
+        "objGuid": "Guid(5066798878584463126, 11266708213974749864)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "4ac01a2a-4c53-3481-d283-cbedda754131",
+          "b": ""
+        },
+        "objGuid": "Guid(5275922459085864997, 36724033650501022)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "11bd0b72-d630-6f70-03b1-20cee2e1f962",
+          "b": ""
+        },
+        "objGuid": "Guid(4906249974578691110, 15446904237974079388)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "1d9feeb8-f864-ca60-cfd6-00f1ca0435c6",
+          "b": ""
+        },
+        "objGuid": "Guid(5089651567089794549, 15392649928389130913)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "83de7188-6c15-7a92-5905-727de84cb827",
+          "b": ""
+        },
+        "objGuid": "Guid(4750858168287476791, 17206685598836656515)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "0e9280b7-041e-8d8a-bc28-e4a93b1850d3",
+          "b": ""
+        },
+        "objGuid": "Guid(5157504428667391899, 8387238430865904029)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "7d275633-707b-2c23-73a1-9f523ff30172",
+          "b": ""
+        },
+        "objGuid": "Guid(5236222430281269300, 9514672556706695863)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "99d612e0-2f6e-ab86-50c2-ab5454f4fa64",
+          "b": ""
+        },
+        "objGuid": "Guid(5145175548317834754, 4524636502478773135)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "ca2be4ac-f13e-e82f-30e0-0f16ff4eaaf0",
+          "b": ""
+        },
+        "objGuid": "Guid(5348886849707270558, 8257247719358458286)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "e325cf71-e75a-b5fb-f8dc-6a359784c721",
+          "b": ""
+        },
+        "objGuid": "Guid(5058570348641272652, 1502553253834704061)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "1691b560-9aa5-5bb8-3c86-9fe3c55f302d",
+          "b": ""
+        },
+        "objGuid": "Guid(4838056702871967879, 9311805865710533300)",
+        "extraType": "Entity",
+        "name": "Head Tracker",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": true,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_utility"
+      },
+      {
+        "guid": {
+          "a": "2be9106e-5b37-c606-ed88-2e9fb1891573",
+          "b": ""
+        },
+        "objGuid": "Guid(5430903145056865169, 16569098362725769641)",
+        "extraType": "FaceCapture",
+        "name": "Face Binding",
+        "anchor": "Face Center",
+        "rttiType": "FaceCapture",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": true,
+        "editable": true
+      },
+      {
+        "guid": {
+          "a": "ab8cff7f-4580-0fd6-84cd-c179d3855ff2",
+          "b": ""
+        },
+        "objGuid": "Guid(4667666177399274390, 4658129685497478284)",
+        "extraType": "Entity",
+        "name": "Head",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": true,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_utility"
+      },
+      {
+        "guid": {
+          "a": "b4206210-e3ed-aef5-16dc-3c7d4b5c6463",
+          "b": ""
+        },
+        "objGuid": "Guid(5255184911362042731, 7607267721084472460)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddObject",
+        "expanded": true,
+        "editable": true,
+        "visualization": true
+      },
+      {
+        "guid": {
+          "a": "5a941199-7daf-8246-94af-ee8829481522",
+          "b": ""
+        },
+        "objGuid": "Guid(5036923364278426996, 4311613122893872553)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Model",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_root",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "06220214-1193-4913-1271-497f88be7b31",
+          "b": ""
+        },
+        "objGuid": "Guid(5535182988844313015, 2977640099746044860)",
+        "extraType": "Entity",
+        "name": "SkeletonAndRenderRoot",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "0d297209-2637-b8a6-60e6-14841ae9483f",
+          "b": ""
+        },
+        "objGuid": "Guid(5052605637725523181, 15886875870900966572)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Root_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "c90edf76-7254-a4ab-b611-1b63dc190bca",
+          "b": ""
+        },
+        "objGuid": "Guid(4658545128938690661, 615303437634924695)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt001_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "84175cb1-32e8-b238-0aee-2970a191bddc",
+          "b": ""
+        },
+        "objGuid": "Guid(5360758129140444409, 404220867314870401)",
+        "extraType": "DynamicJoint",
+        "name": "Dynamic Chain",
+        "rttiType": "DynamicChain",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddComponent",
+        "expanded": true,
+        "editable": true
+      },
+      {
+        "guid": {
+          "a": "a0885f55-2424-1e4e-8f41-585f7c1c7127",
+          "b": ""
+        },
+        "objGuid": "Guid(5478795043683970805, 2461768651290144684)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt002_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "a7fa46ec-d123-a5d8-b124-f880192e9210",
+          "b": ""
+        },
+        "objGuid": "Guid(4858182953341377818, 5740022307434203824)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt003_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "0b46b980-e104-ed8e-bd3d-1ead687deeaf",
+          "b": ""
+        },
+        "objGuid": "Guid(5397589170022171893, 12069337563599421879)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt004_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "9609dede-fe74-ab2d-5aee-71e943756ab0",
+          "b": ""
+        },
+        "objGuid": "Guid(5318398756355107566, 13329424804492986008)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt005_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "898a7816-b2a1-8f0c-5012-2a9ddc49eb25",
+          "b": ""
+        },
+        "objGuid": "Guid(5137746440155309529, 2061852089017153451)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt006_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "05f47c4c-0795-1211-e835-0c634fce736f",
+          "b": ""
+        },
+        "objGuid": "Guid(5614330426156250207, 5248265161034461592)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt007_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "2cc4681a-7dde-f489-dfdc-35c5f1de2d6a",
+          "b": ""
+        },
+        "objGuid": "Guid(4987008141924239421, 12337128475893409967)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_RtStar01_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "5d8fd0fa-0304-8313-c00e-438da5655c10",
+          "b": ""
+        },
+        "objGuid": "Guid(4904920162619821248, 2307958129366929032)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_RtStar02_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "a50aa409-0bda-0fcd-3bab-dc46e1229d18",
+          "b": ""
+        },
+        "objGuid": "Guid(4713553124959979202, 4230697320644519855)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_RtStar03_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "62b7139a-0d46-50c6-52f6-bed3daaedb6a",
+          "b": ""
+        },
+        "objGuid": "Guid(5338639278987520121, 17426819108209398656)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Rt004_jnt 1",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "6df1c73e-7727-b6b6-d515-4ad7fd9c312c",
+          "b": ""
+        },
+        "objGuid": "Guid(5189499316353754101, 15896493732118067876)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf001_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "46d26bdd-67fc-fabd-b452-5022021cc08b",
+          "b": ""
+        },
+        "objGuid": "Guid(5599053584535363890, 1430920410266162068)",
+        "extraType": "DynamicJoint",
+        "name": "Dynamic Chain",
+        "rttiType": "DynamicChain",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "AddComponent",
+        "expanded": true,
+        "editable": true
+      },
+      {
+        "guid": {
+          "a": "11562bcb-e0fc-d452-9dc6-abc30e4e174f",
+          "b": ""
+        },
+        "objGuid": "Guid(4852810102619142989, 1664323354851222719)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf002_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "692639a9-a562-94d8-7087-d545f36c7c7f",
+          "b": ""
+        },
+        "objGuid": "Guid(5372948589494097957, 13857326310956074910)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf003_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "211375a0-5940-bd5a-4b73-43e9dc0c4399",
+          "b": ""
+        },
+        "objGuid": "Guid(5455721132481338713, 2959344166016438685)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf004_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "61ce3b4c-402c-d717-9448-65575c4c471d",
+          "b": ""
+        },
+        "objGuid": "Guid(5547124005611243294, 9285856412169665198)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf005_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "d5b90093-7ef7-6c34-63d5-67ff6effce1e",
+          "b": ""
+        },
+        "objGuid": "Guid(5547060627960859506, 1797434484898143109)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf006_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "db155b9b-cb83-01b8-03d7-90186bcbd2d0",
+          "b": ""
+        },
+        "objGuid": "Guid(5550743010541011836, 15811841154996804518)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf007_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "65339afa-31ee-2bce-72e7-934ea18b830e",
+          "b": ""
+        },
+        "objGuid": "Guid(5689845479241746222, 3121004493850558383)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_LfStar01_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "e7cac200-13d5-f31a-fa30-9d0912f213d4",
+          "b": ""
+        },
+        "objGuid": "Guid(5413607302344418356, 8514842067574980003)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_LfStar02_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "9ea098a0-6c8c-55c1-11bc-c45d49516a90",
+          "b": ""
+        },
+        "objGuid": "Guid(4795617105075947284, 9467610462014974624)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_LfStar03_jnt",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "72f6e479-4cd4-ebfa-b969-95a212d8112d",
+          "b": ""
+        },
+        "objGuid": "Guid(5185317203197244704, 10664132879745137554)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Lf004_jnt 1",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "9887f28a-893f-671d-0299-b69ab38da2ff",
+          "b": ""
+        },
+        "objGuid": "Guid(5699769257045474011, 8346546117053944735)",
+        "extraType": "Entity",
+        "name": "LargeEarrings_Mesh",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": false,
+        "type": "fbx_child",
+        "createdEffectNodeKey": ""
+      },
+      {
+        "guid": {
+          "a": "ef870c3e-cac5-a01d-5aea-16c22421eebe",
+          "b": ""
+        },
+        "objGuid": "Guid(5757190594777671965, 5646137654202608009)",
+        "extraType": "SkinMeshRenderer",
+        "name": "SkinMeshRenderer",
+        "rttiType": "SkinMeshRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "createdBy": "Asset",
+        "expanded": true,
+        "editable": true
+      }
+    ],
+    "effectNodeType": 5,
+    "dependencyData": [
+      {
+        "camData": {
+          "layerVisibleMask": "numbits:64; numblock:2; hexadecimal:0x0 1 ",
+          "zFar": 1000,
+          "zNear": 0.10000000149011612,
+          "clearColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "clearType": 2,
+          "fovy": 60,
+          "alwaysClear": true,
+          "type": 0,
+          "renderOrder": 0,
+          "orthoScale": 1,
+          "viewport": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "transformData": {
+          "localScale": [
+            1,
+            1,
+            1
+          ],
+          "localOrientation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "localPosition": [
+            0,
+            0,
+            40
+          ]
+        }
+      }
+    ]
+  }
+]

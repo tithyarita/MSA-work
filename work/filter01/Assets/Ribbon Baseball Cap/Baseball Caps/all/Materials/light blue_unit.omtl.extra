@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "6fc11d8f-fd77-6b4a-845d-9c97a5c67064",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "light blue_unit",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.6.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7414397535080415248",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7414397535080415248\\Baseball Caps\\all\\Materials\\light blue_unit.omtl",
+    "skinObjGuid": "Guid(4624180105025081053, 16594342245660512907)",
+    "references": [
+      {
+        "propertyName": "_AlbedoTexture",
+        "guid": "591bd334-aefc-55e3-35cf-35be93b4080e"
+      },
+      {
+        "propertyName": "_OpacityTexture",
+        "guid": "00000000-0000-0000-0000-000000000021"
+      }
+    ],
+    "currAuslVersion": "1.0.0"
+  }
+]

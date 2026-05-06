@@ -1,0 +1,17 @@
+[
+  {
+    "guid": {
+      "a": "3c203bb1-26c4-52a1-9294-c553e8d038c8",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderMetal (1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "assetPackageID": "7410389735979352080",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7410389735979352080\\Generative Effects\\Cartooned Cutie.algo.folder\\shaderMetal"
+  }
+]

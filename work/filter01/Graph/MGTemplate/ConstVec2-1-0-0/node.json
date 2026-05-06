@@ -1,0 +1,37 @@
+{
+	"id": "8ed284eb-49c7-586b-d735-541616b8dd71",
+	"name": "Const Vec2",
+	"category": "Constant",
+	"inputs": [
+		{
+			"name": "Input",
+			"description": "Input a vector 2 value",
+			"nameKey": "mg_const_vec2_input_input",
+			"descriptionKey": "mg_const_vec2_input_input_description",
+			"displayType": "Vec2",
+			"displayTypeKey": "graph_type_vec2",
+			"type": "Vector2f"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The vector 2 value",
+			"type": "Vector2f",
+			"displayType": "Vec2",
+			"nameKey": "mg_const_vec2_output_result",
+			"descriptionKey": "mg_const_vec2_output_result_description",
+			"displayTypeKey": "graph_type_vec2"
+		}
+	],
+	"description": "Stores an instance of a vector 2",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.0",
+	"nameKey": "mg_const_vec2_name",
+	"categoryKey": "mg_category_constant",
+	"descriptionKey": "mg_const_vec2_description"
+}

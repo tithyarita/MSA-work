@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "ee873286-25c9-d7db-7995-9d78cbce9fba",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "white_unit",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.6.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "assetPackageID": "7414397535080415248",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7414397535080415248\\Baseball Caps\\all\\Materials\\white_unit.omtl",
+    "skinObjGuid": "Guid(5217593239290142303, 7436413230249930659)",
+    "references": [
+      {
+        "propertyName": "_AlbedoTexture",
+        "guid": "7370a942-c005-0e20-d911-4942e88566fc"
+      },
+      {
+        "propertyName": "_OpacityTexture",
+        "guid": "00000000-0000-0000-0000-000000000021"
+      }
+    ],
+    "currAuslVersion": "1.0.0"
+  }
+]

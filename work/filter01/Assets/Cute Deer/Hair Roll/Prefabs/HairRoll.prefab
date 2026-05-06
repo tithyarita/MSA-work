@@ -1,0 +1,234 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 5066885628884102396, b: 14370587628408802457}
+entities:
+  - __class: Entity
+    name: !<str> HairRoll
+    guid: {a: 5497290053619720392, b: 9674043998103821207}
+    selfvisible: true
+    components:
+      - {localId: 2}
+      - __class: FaceCapture
+        name: !<str> ""
+        guid: {a: 4735956852130899577, b: 2426843332375836058}
+        enabled: true
+        faceid: 0
+        captureType:
+          __class: CaptureType
+          value: HUMAN
+        captureVersion:
+          __class: CaptureVersion
+          value: SOLVEPNP
+        alignoffset: {x: 0, y: 0}
+        alignz: 5
+        isGlobal: true
+        useSceneCameraFov: false
+        isPictureMode: false
+        isFaceCaptureEnable: true
+        calirateVersion:
+          __class: CalibrationType
+          value: V5
+        nearPlane: 0.1000000014901161
+        farPlane: 10000
+        useSceneCameraNearFar: false
+        behaviorWhenTrackerDisappear:
+          __class: BehaviorWhenTrackerDisappear
+          value: ALIGN_VISIBILITY_WITH_TRACKER
+        entityRotateType:
+          __class: EntityRotateType
+          value: ROTATE_AROUND_XYZ_AXIS
+    layer: 0
+  - __class: Entity
+    name: !<str> Head
+    guid: {a: 4956290032857947413, b: 213811661526427304}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4897530610559845534, b: 7369031823149337234}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000071--00000000-0000-0000-0000-000000000071.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-000000000005}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> "hairRoll "
+    guid: {a: 4664795237955058724, b: 7086723217428095395}
+    selfvisible: true
+    components:
+      - {localId: 4}
+    layer: 0
+  - __class: Entity
+    name: !<str> SkeletonAndRenderRoot
+    guid: {a: 5105460800643879703, b: 16879083581845782411}
+    selfvisible: true
+    components:
+      - {localId: 5}
+    layer: 0
+  - __class: Entity
+    name: !<str> rollOurside_mesh
+    guid: {a: 5535990332311923953, b: 7947069119525383086}
+    selfvisible: true
+    components:
+      - {localId: 6}
+      - __class: MeshRenderer
+        name: !<str> mesh0_renderer
+        guid: {a: 4782160015917415364, b: 2678293427671348367}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: dd84d9b0-5be1-91f3-6251-f84f276495f8--dd84d9b0-5be1-91f3-6251-f84f276495f8.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 0b69eec5-08f8-f2fb-10c4-8559cf8c986e--rollOurside_mesh.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> rollIndise_mesh
+    guid: {a: 4882678116527477961, b: 16809250040025827479}
+    selfvisible: true
+    components:
+      - {localId: 7}
+      - __class: MeshRenderer
+        name: !<str> mesh1_renderer
+        guid: {a: 5540961936882216019, b: 11853773081652292255}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: c1cf9fd9-ae81-da53-ab0a-dd69a752f624--c1cf9fd9-ae81-da53-ab0a-dd69a752f624.material}
+        sortingOrder: 2
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 0b69eec5-08f8-f2fb-10c4-8559cf8c986e--rollIndise_mesh.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> hair_mesh
+    guid: {a: 5607715093946411828, b: 14488136626029914517}
+    selfvisible: true
+    components:
+      - {localId: 8}
+      - __class: MeshRenderer
+        name: !<str> mesh2_renderer
+        guid: {a: 5601374092694115253, b: 2030973107645075120}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 34845b10-92d2-7910-5040-4d4181baeb69--34845b10-92d2-7910-5040-4d4181baeb69.material}
+        sortingOrder: 3
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 0b69eec5-08f8-f2fb-10c4-8559cf8c986e--hair_mesh.mesh}
+        castShadow: false
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &2
+name: !<str> ""
+guid: {a: 4828735950506844590, b: 10334603117306276530}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 3}
+  - {localId: 4}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &3
+name: !<str> ""
+guid: {a: 5206393747932288725, b: 13840835928008588682}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> ""
+guid: {a: 5078314912626385731, b: 9686375590393474951}
+enabled: true
+localPosition: {x: 0, y: -0.008445874, z: -1.775961}
+localScale: {x: 1.554727, y: 1.245319, z: 1.245319}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+children:
+  - {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &5
+name: !<str> SkeletonAndRenderRoot
+guid: {a: 5453506980642593796, b: 7201094069567571857}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 0.9999999, z: 0.9999999}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 4}
+children:
+  - {localId: 6}
+  - {localId: 7}
+  - {localId: 8}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &6
+name: !<str> rollOurside_mesh
+guid: {a: 5427853027897975260, b: 15949551561019986863}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &7
+name: !<str> rollIndise_mesh
+guid: {a: 4618080585578600477, b: 5087590813271267204}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &8
+name: !<str> hair_mesh
+guid: {a: 4903071729092098031, b: 12170283437341627015}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic

@@ -1,0 +1,60 @@
+[
+  {
+    "guid": {
+      "a": "30352aed-2962-0577-7a02-3b6a53f74783",
+      "b": ""
+    },
+    "extraType": "ResItemFbxAsset",
+    "name": "Wireframe Glasses Model",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.2.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Model",
+    "importVertexColor": false,
+    "importBlendshape": true,
+    "importAnimation": true,
+    "importVertexAnimation": true,
+    "importNormalTangentBinormal": true,
+    "regenerateNormalTangentBinormal": true,
+    "importCamera": false,
+    "importLights": false,
+    "optimizeAnimation": false,
+    "convertMetersToCentimeters": false,
+    "castShadow": false,
+    "rigMatchArray": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "needAutoRigMatch": true,
+    "assetPackageID": "7403633604179263504",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7403633604179263504\\Resources\\Wireframe Glasses Model.fbx",
+    "materialsGUIDs": [
+      "27ed1b7c-e4a6-904f-f7aa-02ac761cc89c"
+    ],
+    "meshGUIDs": [
+      "00747557-b09d-27e5-a1d3-4d16a825c31d"
+    ],
+    "animazGUIDs": [],
+    "animazExtras": []
+  }
+]

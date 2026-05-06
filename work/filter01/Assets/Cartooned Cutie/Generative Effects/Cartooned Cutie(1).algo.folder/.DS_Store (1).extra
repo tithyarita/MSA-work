@@ -1,0 +1,17 @@
+[
+  {
+    "guid": {
+      "a": "cb764e3a-7074-b080-7bac-4d55ee468297",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": ".DS_Store (1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "assetPackageID": "7410389735979352080",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7410389735979352080\\Generative Effects\\Cartooned Cutie(1).algo.folder\\.DS_Store"
+  }
+]

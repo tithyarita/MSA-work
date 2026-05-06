@@ -1,0 +1,58 @@
+[
+  {
+    "guid": {
+      "a": "5f326e24-21e9-222c-3ecf-7b0466d68e63",
+      "b": ""
+    },
+    "extraType": "ResItemFbxAsset",
+    "name": "LargeEarrings_Model",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.2.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Model",
+    "importVertexColor": false,
+    "importBlendshape": true,
+    "importAnimation": true,
+    "importVertexAnimation": true,
+    "importNormalTangentBinormal": true,
+    "regenerateNormalTangentBinormal": true,
+    "importCamera": false,
+    "importLights": false,
+    "optimizeAnimation": false,
+    "convertMetersToCentimeters": false,
+    "castShadow": false,
+    "rigMatchArray": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "needAutoRigMatch": true,
+    "assetPackageID": "7403633485207830529",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7403633485207830529\\Resources\\LargeEarrings_Model.fbx",
+    "materialsGUIDs": [],
+    "meshGUIDs": [
+      "b672f2f6-2af0-7fbb-667b-4b5d070e3da5"
+    ],
+    "animazGUIDs": [],
+    "animazExtras": []
+  }
+]

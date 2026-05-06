@@ -1,0 +1,147 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 5541210216879559474, b: 1410645463991292806}
+entities:
+  - __class: Entity
+    name: !<str> Cartooned Cutie
+    guid: {a: 5216261615945379098, b: 15675467477139125895}
+    selfvisible: true
+    components:
+      - {localId: 2}
+    layer: 0
+  - __class: Entity
+    name: !<str> GAN Camera
+    guid: {a: 4841876344997318198, b: 5735398348668514440}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 4750629088447279819, b: 18085056819291331741}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5280248011798054650, b: 2440722077999972276}
+          properties:
+            __class: Map
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> Cartooned Cutie
+    guid: {a: 5148766179623719926, b: 16632242982940645507}
+    selfvisible: true
+    components:
+      - {localId: 4}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 5300919945775901448, b: 426160736635750536}
+        enabled: true
+        path: !<str> cartoonedbaby/cartoonedbaby.js
+        properties:
+          __class: Map
+          Channel: !<str> Texture
+          Intensity: 1
+          extraType: !<str> GanComponent
+          ganKey: !<str> cartoonedbaby
+          graphName: !<str> AlSubGraph_Wed28Aug2024070000GMT301i9tc
+          nodeName: !<str> ""
+    layer: 0
+  - __class: Entity
+    name: !<str> Cartooned Cutie Distortion
+    guid: {a: 5116291619058780131, b: 5471923172248405377}
+    selfvisible: true
+    components:
+      - {localId: 5}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 5473338550350407625, b: 17929841297688545462}
+        enabled: true
+        path: !<str> cartoonedbaby/cartoonedbaby.js
+        properties:
+          __class: Map
+          Channel: !<str> Distortion
+          Intensity: 1
+          extraType: !<str> GanComponent
+          ganKey: !<str> cartoonedbaby
+          graphName: !<str> AlSubGraph_Wed28Aug2024070000GMT301i9tc
+          nodeName: !<str> ""
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &2
+name: !<str> ""
+guid: {a: 5328550694115222877, b: 10466634045912265405}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 3}
+  - {localId: 4}
+  - {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &3
+name: !<str> ""
+guid: {a: 5167038297425289826, b: 7834317378474150019}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> ""
+guid: {a: 5538378156635521546, b: 1131825674585673141}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &5
+name: !<str> ""
+guid: {a: 4994672831070734440, b: 16954528175529190536}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic

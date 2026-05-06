@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "6b1b8886-ef57-24d6-d1f0-141cb319888a",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Large Star Hoop Earrings",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Madimi+One&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background: url("img/bg1.jpg") no-repeat center center fixed;
+            font-family: sans-serif;
+            color: #fff;
+            height: 100vh;
+            margin: 0;
+        }
+        h1{
+            font-family: 'Rubik Bubbles', cursive;
+            font-size: 34px;
+            margin-top: 15px;
+            color: rgb(62, 149, 21);
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .frame {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .frame1, .frame2 {
+            width: 250px;
+            height: 250px;
+            margin-top: 20px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .frame1 { background-image: url("img/frame1.jpg"); }
+        .frame2 { background-image: url("img/frame1.jpg"); }
+        .btn1 {
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 20px;
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+            cursor: pointer;
+            border: 1px solid #afafaf;
+            transition: transform 0.2s, background-color 0.2s;
+            font-family: 'Madimi One', sans-serif;
+        }
+        .btn1:hover {
+            transform: scale(1.05);
+            background-color: #ff1a1a;
+        }
+        .frame1 img, .frame2 img {
+            width: 150px;
+            height: 150px;
+        }
+        #quizPage{
+            display:none; 
+            flex-direction: column; 
+            align-items: center; 
+            gap: 20px; 
+        }
+        #answers {
+            display:flex; 
+            flex-direction: column; 
+            gap:10px;
+            width: 30%;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Baloo 2', cursive;
+        }
+        .btn3{
+            padding: 10px 20px;
+            font-size: 18px;
+            width: 50%;
+            border: none;
+            border-radius: 20px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.812);
+            color: rgb(0, 0, 0);
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+            font-family: 'Baloo 2', cursive;
+        }
+        .btn3:hover {
+            transform: scale(1.05);
+            background-color: white;
+        }
+        #question {
+            font-size: 24px; 
+            font-weight: bold;
+            width: 35%;
+            height: 150px;
+            margin: 20px;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.812);
+            border-radius: 10px;
+            color: black;
+            font-family: 'Baloo 2', cursive;
+        }
+        /* .con{
+            width: 40px;
+            height: 40px;
+        }
+        .cons{
+            display: flex;
+            align-items: center;
+            position: relative;
+            left: 300px;
+            border-radius: 20px;
+        } */
+        #numbers{
+            font-size: 24px;
+            color: black;
+            font-family: 'Baloo 2', cursive;
+        }
+        #popup{
+            display:none;
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.6);
+            justify-content:center;
+            align-items:center;}
+        #popupContent{
+            background-image: url(img/frozen.jpg);
+            background-size: cover;
+            background-position: center;
+            color:black;
+            padding:20px;
+            width: 25%;
+            border-radius:15px;
+            text-align:center;
+            font-size:24px;
+            font-family:'Baloo 2',cursive;
+        }
+       #statusBar {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* center on the page horizontally */
+    gap: 30px; /* space between timer and cons */
+    margin-bottom: 15px;
+}
+
+#timer {
+    font-size: 24px;
+    font-weight: bold;
+    color: red;
+    font-family: 'Baloo 2', cursive;
+    background-color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.cons {
+    display: flex;
+    align-items: center;
+    margin-left: 460px;
+
+}
+
+.con {
+    width: 40px;
+    height: 40px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    grid-template-rows: repeat(2, 1fr);    /* 2 rows */
+    gap: 20px;                             /* space between items */
+    width: 500px;                          /* total grid width */
+    height: 500px;                         /* total grid height */
+    margin: 0 auto;                        /* center horizontally */
+}
+
+.grid1, .grid2, .grid3, .grid4 {
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;  /* inner padding */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* subtle shadow */
+    flex-direction: column;
+}
+
+.gift1{
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* keep image inside box without stretching */
+    border-radius: 15px;
+
+}
+.resultpage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.btn4{
+    padding: 5px 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+    background-color:	#075600;
+    color: white;
+    cursor: pointer;
+    border: 1px solid #afafaf;
+    transition: transform 0.2s, background-color 0.2s;
+    font-family:'Rubik Bubbles', cursive;
+    display: flex;
+    align-items: center;
+    justify-content: center;;
+
+}
+.c{
+    width: 30px;
+    height: 30px;
+}
+#finalScore{
+    font-size: 24px;
+    color: black;
+    font-family: 'Baloo 2', cursive;
+    font-weight: bold;
+    margin: 0;
+}
+.result{
+    display: flex;
+    align-items: center;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome To Christmas Game</h1>
+        <div class="frame">
+            <div class="frame1">
+                <img src="img/quiz.png" alt="">
+            </div>
+            <button class="btn1" id="Quiz">Quiz</button>
+            <div class="frame2">
+                <img src="img/card.png" alt="">
+            </div>
+            <button class="btn1" id="Card">Card</button>
+        </div>
+    </div>
+
+    <!-- Quiz Page -->
+    <div id="quizPage">
+        <div id="statusBar">
+            <div id="timer">Time: <span id="timeValue">10</span></div>
+            <div class="cons">
+                <p id="numbers">0</p>
+                <img src="img/cons.png" class="con">
+            </div>
+        </div>
+        <h1>🎄 Christmas Quiz 🎄</h1>
+        <p id="question">Question will appear here</p>
+        <div id="answers"></div>
+    </div>
+
+    <!-- Popup -->
+    <div id="popup">
+        <div id="popupContent"></div>
+    </div>
+
+    <!-- Result Page -->
+    <div class="resultpage" style="display:none;">
+        <h1>Your Result 🎉</h1>
+        <div class="result">
+        <p id="finalScore">0</p> <!-- FIXED: use finalScore instead of numbers -->
+        <img src="img/cons.png" class="con">
+        </div>
+        <div class="grid">
+            <div class="grid1">
+                <img src="img/spin-wheel.png" class="gift1" alt="">
+                <button class="btn4">40<img src="img/cons.png" class="c"></button>
+            </div>
+            <div class="grid2">
+                <img src="img/gift1.png" class="gift1" alt="">
+                <button class="btn4">30<img src="img/cons.png" class="c"></button>
+            </div>
+            <div class="grid3">
+                <img src="img/dis50.png" class="gift1" alt="">
+                <button class="btn4">20<img src="img/cons.png" class="c"></button>
+            </div>
+            <div class="grid4">
+                <img src="img/dis70.png" class="gift1" alt="">
+                <button class="btn4">10<img src="img/cons.png" class="c"></button>
+            </div>
+        </div>
+        <button id="playAgain" class="btn1">Play Again</button>
+    </div>
+
+    <audio id="clickSound" src="sound/click.wav"></audio>
+    <audio id="tickSound" src="sound/tick.mp3"></audio>
+    <audio id="jinglebells" src="sound/jingle bells.mp3" loop></audio>
+
+<script>
+const quizBtn = document.getElementById("Quiz");
+const menu = document.querySelector(".container");
+const quizPage = document.getElementById("quizPage");
+const popup = document.getElementById("popup");
+const popupContent = document.getElementById("popupContent");
+const consEl = document.getElementById("numbers");
+const bgMusic = document.getElementById("jinglebells");
+const resultPage = document.querySelector(".resultpage");
+const finalScoreEl = document.getElementById("finalScore");
+const playAgainBtn = document.getElementById("playAgain");
+
+const clickSound = document.getElementById("clickSound");
+const tickSound = document.getElementById("tickSound");
+
+let selectedQuestions = [];
+let currentQ = 0;
+let score = 0;
+let timeLeft = 10;
+let timerInterval;
+
+const allQuestions = [
+    { q:"Which reindeer has a red nose?", a:["Dasher","Rudolph","Comet","Blitzen"], correct:1 },
+    { q:"What do people usually put on top of a Christmas tree?", a:["Star","Hat","Candle","Bell"], correct:0 },
+    { q:"What color is Santa’s suit?", a:["Blue","Green","Red","Purple"], correct:2 },
+    { q:"Which month is Christmas celebrated?", a:["November","December","January","October"], correct:1 },
+    { q:"What do people traditionally leave out for Santa?", a:["Milk & Cookies","Coffee","Juice","Pizza"], correct:0 },
+    { q:"Which country started the tradition of Christmas trees?", a:["USA","Germany","France","Italy"], correct:1 },
+    { q:"What kind of calendar counts down to Christmas?", a:["Birthday","Advent","Holiday","Daily"], correct:1 },
+    { q:"What do children hang for Santa to fill?", a:["Hats","Stockings","Gloves","Boots"], correct:1 },
+    { q:"Which animal pulls Santa’s sleigh?", a:["Horses","Dogs","Reindeer","Cats"], correct:2 },
+    { q:"What’s Frosty the Snowman’s nose made of?", a:["Carrot","Button","Candy","Coal"], correct:0 },
+];
+
+const questionEl = document.getElementById("question");
+const answersEl = document.getElementById("answers");
+
+// -------------------- Start Quiz --------------------
+quizBtn.onclick = () => {
+    menu.style.display = "none";
+    quizPage.style.display = "flex";
+    bgMusic.play();
+    bgMusic.volume = 0.5;
+    startQuiz();
+};
+
+// Initialize Quiz
+function startQuiz() {
+    selectedQuestions = allQuestions.sort(() => Math.random() - 0.5).slice(0, 5);
+    currentQ = 0;
+    score = 0;
+    consEl.innerText = 0;
+    resultPage.style.display = "none";
+    loadQuiz();
+}
+
+// Start Timer
+function startTimer() {
+    timeLeft = 10;
+    document.getElementById("timeValue").innerText = timeLeft;
+
+    timerInterval = setInterval(() => {
+        timeLeft--;
+        document.getElementById("timeValue").innerText = timeLeft;
+
+        if (timeLeft <= 3 && timeLeft > 0) tickSound.play();
+
+        if (timeLeft <= 0) {
+            clearInterval(timerInterval);
+            showWrongPopup(selectedQuestions[currentQ], true);
+        }
+    }, 1000);
+}
+
+// Load Quiz Question
+function loadQuiz() {
+    if (currentQ >= selectedQuestions.length) {
+        // Show result page
+        quizPage.style.display = "none";
+        popup.style.display = "none";
+        finalScoreEl.innerText = score * 10; // ✅ now updates correctly
+        resultPage.style.display = "flex";
+
+        bgMusic.pause();
+        bgMusic.currentTime = 0;
+        bgMusic.play();
+        return;
+    }
+
+
+
+    const q = selectedQuestions[currentQ];
+    questionEl.innerText = q.q;
+    answersEl.innerHTML = "";
+
+    q.a.forEach((option, index) => {
+        const btn = document.createElement("button");
+        btn.classList.add("btn3");
+        btn.innerText = option;
+
+        btn.onclick = () => {
+            clickSound.play();
+            clearInterval(timerInterval);
+            document.querySelectorAll(".btn3").forEach(b => b.disabled = true);
+
+            if (index === q.correct) {
+                btn.style.backgroundColor = "lightgreen";
+                score++;
+                consEl.innerText = parseInt(consEl.innerText) + 10;
+                setTimeout(() => {
+                    currentQ++;
+                    loadQuiz();
+                }, 1000);
+            } else {
+                btn.style.backgroundColor = "red";
+                showWrongPopup(q, false);
+            }
+        };
+        answersEl.appendChild(btn);
+    });
+
+    startTimer();
+}
+
+// Wrong Answer Popup
+function showWrongPopup(q, timeout=false) {
+    let countdown = 5;
+    const message = timeout ? "❌ Time's up!" : "❌ Wrong!";
+    popupContent.innerHTML = `${message}<br>✅ Correct answer: <b style="color:green">${q.a[q.correct]}</b><br>Wait ${countdown} seconds...`;
+    popup.style.display = "flex";
+
+    const interval = setInterval(() => {
+        countdown--;
+        if (countdown <= 0) {
+            clearInterval(interval);
+            popup.style.display = "none";
+            currentQ++;
+            loadQuiz();
+        } else {
+            popupContent.innerHTML = `${message}<br>✅ Correct answer: <b style="color:green">${q.a[q.correct]}</b><br>Wait ${countdown} seconds...`;
+        }
+    }, 1000);
+}
+
+// Play Again Button
+playAgainBtn.onclick = () => {
+    resultPage.style.display = "none";
+    menu.style.display = "flex";
+};
+</script>
+
+
+</body>
+</html>

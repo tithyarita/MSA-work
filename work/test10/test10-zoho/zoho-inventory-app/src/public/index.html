@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Contacts List</h1>
+    <ul id="contacts-list"></ul>
+
+    <script>
+        async function fetchContacts() {
+            try {
+                const response = await fetch('/zoho/contacts');
+                const contacts = await response.json();
+                const contactsList = document.getElementById('contacts-list');
+
+                contacts.forEach(contact => {
+                    const listItem = document.createElement('li');
+                    listItem.textContent = `${contact.name} - ${contact.email} - ${contact.phone}`;
+                    contactsList.appendChild(listItem);
+                });
+            } catch (error) {
+                console.error('Error fetching contacts:', error);
+            }
+        }
+
+        fetchContacts();
+    </script>
+</body>
+</html>

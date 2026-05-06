@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "67b7188c-e0d7-ded5-2d4f-071e6dc9aa3c",
+      "b": ""
+    },
+    "extraType": "JSAssetHeadfitting",
+    "name": "3D Head Binding Mesh",
+    "expandInPanel": false,
+    "fillEyes": true,
+    "fillMouth": true,
+    "faceIndex": 0,
+    "fillEar": false,
+    "supportEar": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Mesh",
+    "assetPackageID": "7414397535080415248",
+    "resourceFilePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7414397535080415248\\Baseball Caps\\all\\Meshes\\3D Head Binding Mesh.headJSA"
+  }
+]

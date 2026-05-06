@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "e2b548a3-67b3-ef72-3816-23e0ddf0007d",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "antlers",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

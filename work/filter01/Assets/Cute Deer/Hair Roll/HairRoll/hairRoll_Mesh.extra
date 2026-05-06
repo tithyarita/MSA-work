@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "fefe9532-a480-e217-5db1-85bafdaa5a72",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "hairRoll_Mesh",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

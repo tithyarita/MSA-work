@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "e275a255-e6a8-27cd-a7e6-be05fcc75881",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Cartooned Cutie (1)",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]
